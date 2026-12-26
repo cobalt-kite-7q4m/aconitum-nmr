@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="493.2pt" height="334.8pt" viewBox="0 0 493.2 334.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T16:03:27.079221</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 334.8 
+L 493.2 334.8 
+L 493.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 101.364098 90.367138 
+L 84.805208 99.927698 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 84.805208 99.927698 
+L 84.805208 119.048819 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 101.364098 128.609379 
+L 84.805208 119.048819 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 101.364098 128.609379 
+L 117.922989 119.048819 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 101.364098 128.609379 
+L 114.481187 142.567797 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 101.364098 128.609379 
+L 84.805208 143.906276 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 117.922989 119.048819 
+L 134.481879 128.609379 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 134.481879 128.609379 
+L 151.04077 119.048819 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 84.805208 143.906276 
+L 92.130936 126.431154 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 94.259117 121.354497 
+L 96.297383 116.492325 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 102.589762 104.503382 
+L 117.922989 80.806578 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 94.778784 109.952902 
+L 86.468745 109.737987 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 83.14167 109.651942 
+L 76.812579 109.488259 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 76.812579 109.488259 
+L 67.252019 92.929368 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 168.049016 72.024302 
+L 184.607907 62.463742 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 167.150304 70.467732 
+L 183.709194 60.907172 
+" clip-path="url(#p59684904b4)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="101.364098" y="87.703167" transform="rotate(-0 101.364098 87.703167)">E</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="161.863324" y="75.083227" transform="rotate(-0 161.863324 75.083227)">B</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="186.453085" y="60.551176" transform="rotate(-0 186.453085 60.551176)">C</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="109.127273" y="146.213796" transform="rotate(-0 109.127273 146.213796)">U</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="81.937039" y="148.890753" transform="rotate(-0 81.937039 148.890753)">I</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="80.980983" y="100.131895" transform="rotate(-0 80.980983 100.131895)">T</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="113.525131" y="80.628352" transform="rotate(-0 113.525131 80.628352)">H</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="74.326833" y="114.855158" transform="rotate(-0 74.326833 114.855158)">L</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="65.722329" y="91.221453" transform="rotate(-0 65.722329 91.221453)">X</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="80.980983" y="120.784603" transform="rotate(-0 80.980983 120.784603)">Q</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="101.364098" y="125.754197" transform="rotate(-0 101.364098 125.754197)">R</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="114.481187" y="118.488171" transform="rotate(-0 114.481187 118.488171)">K</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="135.246724" y="134.549913" transform="rotate(-0 135.246724 134.549913)">V</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="154.100149" y="124.035194" transform="rotate(-0 154.100149 124.035194)">O</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.2px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="98.993079" y="112.624472" transform="rotate(-0 98.993079 112.624472)">氮</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.1px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle" x="126.240676" y="32.828" transform="rotate(-0 126.240676 32.828)">(a)  甲基邻域与局部片段</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_17">
+    <path d="M 342.082746 90.367138 
+L 325.523855 99.927698 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 325.523855 99.927698 
+L 325.523855 119.048819 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 342.082746 128.609379 
+L 325.523855 119.048819 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 342.082746 128.609379 
+L 358.641636 119.048819 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 342.082746 128.609379 
+L 355.199835 142.567797 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 342.082746 128.609379 
+L 325.523855 143.906276 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 358.641636 119.048819 
+L 375.200527 128.609379 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 375.200527 128.609379 
+L 391.759417 119.048819 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 325.523855 143.906276 
+L 332.849584 126.431154 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 334.977765 121.354497 
+L 337.016031 116.492325 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 343.30841 104.503382 
+L 348.214486 96.921265 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 351.053972 92.532968 
+L 358.641636 80.806578 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 335.497432 109.952902 
+L 327.187393 109.737987 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 323.860318 109.651942 
+L 317.531227 109.488259 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 317.531227 109.488259 
+L 307.970667 92.929368 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 408.767664 72.024302 
+L 425.326555 62.463742 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 407.868952 70.467732 
+L 424.427842 60.907172 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 342.082746 90.367138 
+L 358.641636 99.927698 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 358.641636 119.048819 
+L 358.641636 99.927698 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 375.200527 90.367138 
+L 358.641636 99.927698 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 358.641636 80.806578 
+L 358.641636 99.927698 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 391.759417 119.048819 
+L 372.16473 96.422159 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 367.197063 90.685823 
+L 358.641636 80.806578 
+" clip-path="url(#p5f9f6d3f5d)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="342.082746" y="87.703167" transform="rotate(-0 342.082746 87.703167)">E</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="364.951606" y="105.868232" transform="rotate(-0 364.951606 105.868232)">M</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="402.581972" y="75.083227" transform="rotate(-0 402.581972 75.083227)">B</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="427.171733" y="60.551176" transform="rotate(-0 427.171733 60.551176)">C</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="349.845921" y="146.213796" transform="rotate(-0 349.845921 146.213796)">U</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="322.655687" y="148.890753" transform="rotate(-0 322.655687 148.890753)">I</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="321.699631" y="100.131895" transform="rotate(-0 321.699631 100.131895)">T</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="354.243779" y="80.628352" transform="rotate(-0 354.243779 80.628352)">H</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="315.045481" y="114.855158" transform="rotate(-0 315.045481 114.855158)">L</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="306.440977" y="91.221453" transform="rotate(-0 306.440977 91.221453)">X</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="321.699631" y="120.784603" transform="rotate(-0 321.699631 120.784603)">Q</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="342.082746" y="125.754197" transform="rotate(-0 342.082746 125.754197)">R</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="355.199835" y="118.488171" transform="rotate(-0 355.199835 118.488171)">K</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="375.965372" y="134.549913" transform="rotate(-0 375.965372 134.549913)">V</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="394.818797" y="124.035194" transform="rotate(-0 394.818797 124.035194)">O</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="370.229036" y="87.129533" transform="rotate(-0 370.229036 87.129533)">N</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.2px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="339.711727" y="112.624472" transform="rotate(-0 339.711727 112.624472)">氮</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.1px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle" x="366.959324" y="32.828" transform="rotate(-0 366.959324 32.828)">(b)  M 汇合两端，含氮 CH 接到 O</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="line2d_40">
+    <path d="M 101.364098 241.806414 
+L 84.805208 251.366974 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 84.805208 251.366974 
+L 84.805208 270.488095 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 101.364098 280.048655 
+L 84.805208 270.488095 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 101.364098 280.048655 
+L 117.922989 270.488095 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 101.364098 280.048655 
+L 114.481187 294.007073 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_45">
+    <path d="M 101.364098 280.048655 
+L 84.805208 295.345552 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_46">
+    <path d="M 117.922989 270.488095 
+L 134.481879 280.048655 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_47">
+    <path d="M 134.481879 280.048655 
+L 151.04077 270.488095 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_48">
+    <path d="M 84.805208 295.345552 
+L 92.130936 277.87043 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_49">
+    <path d="M 94.259117 272.793773 
+L 96.297383 267.931601 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_50">
+    <path d="M 102.589762 255.942658 
+L 107.495838 248.360541 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_51">
+    <path d="M 110.335324 243.972244 
+L 117.922989 232.245853 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_52">
+    <path d="M 94.778784 261.392178 
+L 86.468745 261.177263 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_53">
+    <path d="M 83.14167 261.091218 
+L 76.812579 260.927534 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_54">
+    <path d="M 76.812579 260.927534 
+L 67.252019 244.368644 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 168.049016 223.463578 
+L 184.607907 213.903018 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_56">
+    <path d="M 167.150304 221.907008 
+L 183.709194 212.346448 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_57">
+    <path d="M 101.364098 241.806414 
+L 117.922989 251.366974 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_58">
+    <path d="M 117.922989 270.488095 
+L 117.922989 251.366974 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_59">
+    <path d="M 134.481879 241.806414 
+L 117.922989 251.366974 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_60">
+    <path d="M 117.922989 232.245853 
+L 117.922989 251.366974 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_61">
+    <path d="M 151.04077 270.488095 
+L 131.446082 247.861435 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_62">
+    <path d="M 126.478415 242.125099 
+L 117.922989 232.245853 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_63">
+    <path d="M 151.04077 270.488095 
+L 151.04077 251.366974 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_64">
+    <path d="M 151.04077 251.366974 
+L 134.481879 241.806414 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_65">
+    <path d="M 151.04077 251.366974 
+L 141.633178 234.540388 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_66">
+    <path d="M 151.04077 251.366974 
+L 167.59966 241.806414 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_67">
+    <path d="M 134.481879 241.806414 
+L 134.481879 222.685293 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_68">
+    <path d="M 141.633178 196.565842 
+L 141.633178 234.540388 
+" clip-path="url(#p679e092d33)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="101.364098" y="239.142443" transform="rotate(-0 101.364098 239.142443)">E</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="124.232958" y="257.307507" transform="rotate(-0 124.232958 257.307507)">M</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="131.040077" y="226.904926" transform="rotate(-0 131.040077 226.904926)">G</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="138.000165" y="195.813983" transform="rotate(-0 138.000165 195.813983)">F</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="145.07498" y="233.406107" transform="rotate(-0 145.07498 233.406107)">S</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="171.997518" y="243.157878" transform="rotate(-0 171.997518 243.157878)">D</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="161.863324" y="226.522503" transform="rotate(-0 161.863324 226.522503)">B</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="186.453085" y="211.990451" transform="rotate(-0 186.453085 211.990451)">C</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="109.127273" y="297.653072" transform="rotate(-0 109.127273 297.653072)">U</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="81.937039" y="300.330029" transform="rotate(-0 81.937039 300.330029)">I</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="80.980983" y="251.571171" transform="rotate(-0 80.980983 251.571171)">T</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="113.525131" y="232.067628" transform="rotate(-0 113.525131 232.067628)">H</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="74.326833" y="266.294434" transform="rotate(-0 74.326833 266.294434)">L</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="65.722329" y="242.660729" transform="rotate(-0 65.722329 242.660729)">X</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="80.980983" y="272.223879" transform="rotate(-0 80.980983 272.223879)">Q</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="101.364098" y="277.193473" transform="rotate(-0 101.364098 277.193473)">R</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="114.481187" y="269.927447" transform="rotate(-0 114.481187 269.927447)">K</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="135.246724" y="285.989188" transform="rotate(-0 135.246724 285.989188)">V</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="154.100149" y="275.47447" transform="rotate(-0 154.100149 275.47447)">O</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="154.29136" y="256.16024" transform="rotate(-0 154.29136 256.16024)">J</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="129.510388" y="238.568809" transform="rotate(-0 129.510388 238.568809)">N</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8.2px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="98.993079" y="264.063748" transform="rotate(-0 98.993079 264.063748)">氮</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 9.1px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle" x="126.240676" y="184.267276" transform="rotate(-0 126.240676 184.267276)">(c)  J 接回含氧链两端</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="line2d_69">
+    <path d="M 342.082746 241.806414 
+L 325.523855 251.366974 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_70">
+    <path d="M 325.523855 251.366974 
+L 325.523855 270.488095 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_71">
+    <path d="M 342.082746 280.048655 
+L 325.523855 270.488095 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_72">
+    <path d="M 342.082746 280.048655 
+L 358.641636 270.488095 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_73">
+    <path d="M 342.082746 280.048655 
+L 355.199835 294.007073 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_74">
+    <path d="M 342.082746 280.048655 
+L 325.523855 295.345552 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_75">
+    <path d="M 358.641636 270.488095 
+L 375.200527 280.048655 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_76">
+    <path d="M 375.200527 280.048655 
+L 391.759417 270.488095 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_77">
+    <path d="M 325.523855 295.345552 
+L 332.849584 277.87043 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_78">
+    <path d="M 334.977765 272.793773 
+L 337.016031 267.931601 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_79">
+    <path d="M 343.30841 255.942658 
+L 348.214486 248.360541 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_80">
+    <path d="M 351.053972 243.972244 
+L 358.641636 232.245853 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_81">
+    <path d="M 335.497432 261.392178 
+L 327.187393 261.177263 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_82">
+    <path d="M 323.860318 261.091218 
+L 317.531227 260.927534 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_83">
+    <path d="M 317.531227 260.927534 
+L 307.970667 244.368644 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_84">
+    <path d="M 408.767664 223.463578 
+L 425.326555 213.903018 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_85">
+    <path d="M 407.868952 221.907008 
+L 424.427842 212.346448 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_86">
+    <path d="M 342.082746 241.806414 
+L 358.641636 251.366974 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_87">
+    <path d="M 358.641636 270.488095 
+L 358.641636 251.366974 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_88">
+    <path d="M 375.200527 241.806414 
+L 358.641636 251.366974 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_89">
+    <path d="M 358.641636 232.245853 
+L 358.641636 251.366974 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_90">
+    <path d="M 391.759417 270.488095 
+L 372.16473 247.861435 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_91">
+    <path d="M 367.197063 242.125099 
+L 358.641636 232.245853 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_92">
+    <path d="M 391.759417 270.488095 
+L 391.759417 251.366974 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_93">
+    <path d="M 391.759417 251.366974 
+L 375.200527 241.806414 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_94">
+    <path d="M 391.759417 251.366974 
+L 382.351826 234.540388 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_95">
+    <path d="M 391.759417 251.366974 
+L 408.318308 241.806414 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_96">
+    <path d="M 375.200527 241.806414 
+L 375.200527 222.685293 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_97">
+    <path d="M 382.351826 196.565842 
+L 382.351826 215.708277 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_98">
+    <path d="M 382.351826 221.404458 
+L 382.351826 234.540388 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #454b50; stroke-width: 0.72; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_99">
+    <path d="M 391.759417 213.124733 
+L 408.318308 222.685293 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_100">
+    <path d="M 408.318308 241.806414 
+L 408.318308 222.685293 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_101">
+    <path d="M 375.200527 222.685293 
+L 391.759417 213.124733 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_102">
+    <path d="M 391.759417 213.124733 
+L 382.351826 196.565842 
+" clip-path="url(#pfe6d1c4fcc)" style="fill: none; stroke: #176082; stroke-width: 1.07; stroke-linecap: round"/>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="342.082746" y="239.142443" transform="rotate(-0 342.082746 239.142443)">E</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="364.951606" y="257.307507" transform="rotate(-0 364.951606 257.307507)">M</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="371.758725" y="226.904926" transform="rotate(-0 371.758725 226.904926)">G</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="394.053952" y="211.416818" transform="rotate(-0 394.053952 211.416818)">P</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="378.718813" y="195.813983" transform="rotate(-0 378.718813 195.813983)">F</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="385.793628" y="233.406107" transform="rotate(-0 385.793628 233.406107)">S</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="412.716166" y="243.157878" transform="rotate(-0 412.716166 243.157878)">D</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="402.581972" y="226.522503" transform="rotate(-0 402.581972 226.522503)">B</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="427.171733" y="211.990451" transform="rotate(-0 427.171733 211.990451)">C</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="349.845921" y="297.653072" transform="rotate(-0 349.845921 297.653072)">U</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="322.655687" y="300.330029" transform="rotate(-0 322.655687 300.330029)">I</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="321.699631" y="251.571171" transform="rotate(-0 321.699631 251.571171)">T</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="354.243779" y="232.067628" transform="rotate(-0 354.243779 232.067628)">H</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="315.045481" y="266.294434" transform="rotate(-0 315.045481 266.294434)">L</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="306.440977" y="242.660729" transform="rotate(-0 306.440977 242.660729)">X</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="321.699631" y="272.223879" transform="rotate(-0 321.699631 272.223879)">Q</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="342.082746" y="277.193473" transform="rotate(-0 342.082746 277.193473)">R</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="355.199835" y="269.927447" transform="rotate(-0 355.199835 269.927447)">K</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="375.965372" y="285.989188" transform="rotate(-0 375.965372 285.989188)">V</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="394.818797" y="275.47447" transform="rotate(-0 394.818797 275.47447)">O</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="395.010008" y="256.16024" transform="rotate(-0 395.010008 256.16024)">J</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 6.7px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="370.229036" y="238.568809" transform="rotate(-0 370.229036 238.568809)">N</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 8.2px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle; fill: #17232a" x="339.711727" y="264.063748" transform="rotate(-0 339.711727 264.063748)">氮</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 9.1px; font-family: 'Arial', 'Microsoft YaHei'; text-anchor: middle" x="366.959324" y="184.267276" transform="rotate(-0 366.959324 184.267276)">(d)  接入双键，P 补齐含氧环</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p59684904b4">
+   <rect x="62.471739" y="36.828" width="127.537875" height="114.726724"/>
+  </clipPath>
+  <clipPath id="p5f9f6d3f5d">
+   <rect x="303.190386" y="36.828" width="127.537875" height="114.726724"/>
+  </clipPath>
+  <clipPath id="p679e092d33">
+   <rect x="62.471739" y="188.267276" width="127.537875" height="114.726724"/>
+  </clipPath>
+  <clipPath id="pfe6d1c4fcc">
+   <rect x="303.190386" y="188.267276" width="127.537875" height="114.726724"/>
+  </clipPath>
+ </defs>
+</svg>

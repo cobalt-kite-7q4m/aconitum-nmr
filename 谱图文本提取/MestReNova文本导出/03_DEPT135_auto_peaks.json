@@ -1,0 +1,514 @@
+{
+  "method": "MestReNova Peaks(spectrum, full-scale region) with empty recorded peak list in an unsaved copy",
+  "threshold": 0,
+  "region": {
+    "fromX": -9.23977078551215,
+    "toX": 239.23384518864523,
+    "fromY": -5071.9286938969835,
+    "toY": 5678.217233411118
+  },
+  "original_peak_count": 0,
+  "count": 25,
+  "peaks": [
+    {
+      "id": "{4a9f41ef-0b29-42b0-9251-3dece3b040f8}",
+      "shift_ppm": [
+        77.23215657425908
+      ],
+      "width_ppm": [
+        0.024367843808870825
+      ],
+      "intensity": 1814.0588546404747,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{7d5160a6-5907-427a-bd4d-30f0cec5c424}",
+      "shift_ppm": [
+        76.72410035177434
+      ],
+      "width_ppm": [
+        0.03522837385285671
+      ],
+      "intensity": 2282.3970778536723,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e40fce7d-1bea-40a8-8c13-c88814f22e27}",
+      "shift_ppm": [
+        76.30659736990454
+      ],
+      "width_ppm": [
+        0.08976077590546645
+      ],
+      "intensity": 750.9535466135163,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{3f4df790-2ebb-4054-9ff2-5cf1819e2e81}",
+      "shift_ppm": [
+        75.0673162695616
+      ],
+      "width_ppm": [
+        0.05803924355432299
+      ],
+      "intensity": 706.9215329970464,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{31da2181-7189-4c02-85a1-7403140287fb}",
+      "shift_ppm": [
+        73.45421317693287
+      ],
+      "width_ppm": [
+        0.07827999488836206
+      ],
+      "intensity": 960.7731229072664,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c0d7d148-0f7a-4401-aa49-35b878fba5b7}",
+      "shift_ppm": [
+        68.86439476064857
+      ],
+      "width_ppm": [
+        0.023658041781393368
+      ],
+      "intensity": 3485.843721393566,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9a4f8879-afdf-4d00-a6fe-fa4fd1c19fcd}",
+      "shift_ppm": [
+        67.72316399223136
+      ],
+      "width_ppm": [
+        0.03510342528951195
+      ],
+      "intensity": 2345.880782053565,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{be4ef4bd-2cf3-43fd-8560-d58c818930b1}",
+      "shift_ppm": [
+        66.32829085771164
+      ],
+      "width_ppm": [
+        0.08471436018071657
+      ],
+      "intensity": 1129.411878041121,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e9572ed0-1f50-46b6-ac31-4d45b450fa0f}",
+      "shift_ppm": [
+        50.84857043437098
+      ],
+      "width_ppm": [
+        0.05358194808993693
+      ],
+      "intensity": 956.5452915464163,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{66c416f0-28cf-41f1-a45a-b9d65b8be859}",
+      "shift_ppm": [
+        48.65274248280626
+      ],
+      "width_ppm": [
+        0.016722117704735848
+      ],
+      "intensity": 601.169858334498,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{1102ffaf-4710-4ce1-bf9a-b6c187f913ce}",
+      "shift_ppm": [
+        46.0094476775293
+      ],
+      "width_ppm": [
+        0.030457037266823493
+      ],
+      "intensity": 600.6127086596987,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0e9e3c91-f73a-4b3f-98b6-75dc6a46bf63}",
+      "shift_ppm": [
+        44.6666913742783
+      ],
+      "width_ppm": [
+        0.04809742264760939
+      ],
+      "intensity": 1713.5962390674856,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{bc7576c8-bf17-40e0-889b-4145507866bd}",
+      "shift_ppm": [
+        44.45544423456083
+      ],
+      "width_ppm": [
+        0.018042162166873228
+      ],
+      "intensity": 2866.977496048951,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{03242e4c-2cf8-4c6a-9bc5-20a38b9ca170}",
+      "shift_ppm": [
+        44.29570579273005
+      ],
+      "width_ppm": [
+        0.02251551150392044
+      ],
+      "intensity": 1410.968769005921,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8832aa99-6f1f-4f81-b12d-5f1d8ac47d6c}",
+      "shift_ppm": [
+        44.20820302584322
+      ],
+      "width_ppm": [
+        0.02176437011076294
+      ],
+      "intensity": 3849.058360072533,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{b80895a5-9188-4df4-97c7-b377b1d90a47}",
+      "shift_ppm": [
+        44.066336030829426
+      ],
+      "width_ppm": [
+        0.021329700943413923
+      ],
+      "intensity": 3849.5044211815243,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{be653124-5223-4c26-8b68-c10c796225c5}",
+      "shift_ppm": [
+        43.98037067780152
+      ],
+      "width_ppm": [
+        0.023928721218740404
+      ],
+      "intensity": 898.3369241219063,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{b44fd76a-78c2-4882-b281-d5199dd92175}",
+      "shift_ppm": [
+        42.70179882267542
+      ],
+      "width_ppm": [
+        0.025402481430916227
+      ],
+      "intensity": 3090.752989087535,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d4a3adb1-d04d-4f61-b5b4-4f4d96828daf}",
+      "shift_ppm": [
+        25.750785056920613
+      ],
+      "width_ppm": [
+        0.02176437011076294
+      ],
+      "intensity": 2208.996908491527,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4cdbedc7-ad61-4141-b1b9-fc9b9567eb8b}",
+      "shift_ppm": [
+        25.512791418182466
+      ],
+      "width_ppm": [
+        0.02924315714511638
+      ],
+      "intensity": 1114.0857268479765,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{143a2772-d53a-4ee4-8138-8ba2fa44efee}",
+      "shift_ppm": [
+        21.937547680005412
+      ],
+      "width_ppm": [
+        0.017751810241414007
+      ],
+      "intensity": 2703.782482208324,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c9596f0a-68ce-4c8a-8a3d-a839c66e2e48}",
+      "shift_ppm": [
+        21.473713110560745
+      ],
+      "width_ppm": [
+        0.017962583436013497
+      ],
+      "intensity": 2456.6837373447356,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8a4a4b3e-4e6a-47e3-9c3e-08c8dffc11d2}",
+      "shift_ppm": [
+        13.52940465054055
+      ],
+      "width_ppm": [
+        0.06587944326032119
+      ],
+      "intensity": 670.6855576929636,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c6f21f8c-7257-4aab-9a58-32fbf406bab8}",
+      "shift_ppm": [
+        1.02351191306822
+      ],
+      "width_ppm": [
+        0.017644703859902713
+      ],
+      "intensity": 14144.641417984581,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{fc011d72-da52-4e88-9ab1-2ab8ab550194}",
+      "shift_ppm": [
+        0.000027827885601101102
+      ],
+      "width_ppm": [
+        0.01799241967564589
+      ],
+      "intensity": 1156.5949268249492,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    }
+  ]
+}

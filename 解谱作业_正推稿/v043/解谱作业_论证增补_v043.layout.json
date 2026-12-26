@@ -1,0 +1,848 @@
+{
+  "source": "解谱作业_论证增补_v043.md",
+  "source_sha256": "8452f350686e9c9bc29bcd1563e2534492af89a86b5bc5383d63ec27a6c26145",
+  "style_sha256": "a7c2044b90c1d2a8ba1d1c258b9f9b3448790c7ed39630c344b61976141fc4da",
+  "pages": 44,
+  "visible_text_check": "Exact character match on the composed manuscript before embedding vector artwork.",
+  "opening_labels": {
+    "masthead": "有机化学",
+    "masthead_english": "Chinese Journal of Organic Chemistry",
+    "article_type_english": "ARTICLE",
+    "course": "有机化学小班",
+    "article_type": "解谱作业",
+    "author": "Anonymous",
+    "affiliation": "",
+    "abstract_label": "摘要",
+    "keywords_label": "关键词",
+    "keywords": "乌头属生物碱；核磁共振；谱图解析；相对构型"
+  },
+  "content_characters_without_whitespace": 25545,
+  "sections": 8,
+  "tables": 8,
+  "table_body_rows": 91,
+  "figures": 48,
+  "vector_figures": {
+    "1": "3151797167458b13826c3927fd6e6908094d12b5d09863f08543e0ee20cc2cb3",
+    "2": "e2d4e9f579f81302bf963c24a35b9dbcb3f57dd69e346a32a53176454e1e8472",
+    "3": "06734ce4c0c4daed9646fdcf7820031a783c1e5a1f5c89ad30a84bb72974fe45",
+    "4": "2deea47b6003a136bc5ad3cea12fb1783ae8c4f34e19beeabf70a9d20d07b552",
+    "5": "d9a9226383326b4cc52542da71212bbe91a1d8371eb221130d41c710c7c3374b",
+    "6": "f223ea42a44dcdaa574712aacc99b45475c56f19e4da15bb49f88ae8f9e1c520",
+    "7": "bb8dba655da467e0325f576f064ef8a6ab47bc2327e4ea6ba0a36971b9d4e6d5",
+    "8": "a73e05932ecf84e37d79d76c919bb93838ac18b3df3a43a85889a98e57c6a8e2",
+    "9": "e72c60c33c28ec1a473ac9d9e5410222a5fe8220548abeec5412c6f593d0ff41",
+    "10": "3748f6027f5798e2a26c36c0e8e74c11230b4e32f74b1c4c637191621840257a",
+    "11": "fdacb2c319ad2238f479c50d695ead1fe20e25d57dd5eb07b4f2b18c002d1ace",
+    "12": "13a584593231eae346a31920b20e1d90ffc83687d5a8b995c93d373824d5bc34",
+    "13": "45c871f529dd9db6d253fbfbce2b6d9860fc2664852baaa6709597fa66f71a89",
+    "14": "f481883caccd0b590bfd776dfcb892b24d784c5c3895eb244955ce7175182266",
+    "15": "90d7dda67f7bfac6dd6813b81a37ebfaf72390a81464724a5b79bbbdd1429391",
+    "16": "a4befbb927e2faaad1bb49e9edc53700e3981b78a1a4d55867fce6d2b4bf08de",
+    "17": "c01b0c924a5c16b12384223c524f3b7e174d2d851778f389c46ab7e638f893e1",
+    "18": "2e0b565b0052c7401aa0528b9ce948081f853987c5f237b6a47488f02cb226af",
+    "19": "cbc03f711d4dfa7f6e700bea225518ddfa13cc8fdd95e641ad5d446e4c71ba8e",
+    "20": "12d0fa8b28c1506a74e937e3c7790e70484545a2d9c96d9f1b36c252435df8d3",
+    "21": "dba79a6334e9236103a949ec53dd623e33673fd614e72bb131cf14aa8663ac08",
+    "24": "54e56d47de1f814e2716e4603933039304177117e410393185e1337de8e61930",
+    "25": "efa98faaf472fb401760d5816201425d3bb0718d06c1b7bcd524c241bb6af203",
+    "27": "29252d71b6bd877aab916781e5077bc56746118254e690c11350f713349b0cf6",
+    "35": "b74038546a1eebdc23b8ce93e249a73ad8a24c1b93cc3a44b6369e0f73567521",
+    "42": "f3626f86dedf31b6687514acdcfdbcb53203a37e077a08126cd190573e3b769e",
+    "44": "5d81c2250976f4657289e5cf5ee6626cf9835ed0efe2637884e315cc81326361",
+    "47": "c72bf95b6b1ab5bfef40514cd38a7dcb67c5abd2bc2c9d1f4a9abd7ef04e51c3"
+  },
+  "image_sha256": {
+    "配图\\图01_原题IR.png": "3e44107a428cca8dca4852b542069c496210a9e418d76767450195479d90d5fc",
+    "配图\\图02_一维谱总览.png": "0692f8fdcf982e01b85c7f3faf1b9cfb5099969933b75313620661d57e6eff33",
+    "配图\\图03_近邻碳与HSQC分辨率.png": "6256b3405496009052d6b18eb7c333d4afe6acfcd944bac2a1eee6c1c961e3ba",
+    "配图\\图04_谱线数与氢数.png": "0cc11d7f635c37da09c908e11540b18a229ac14610c8ebd9e72318e500eb29fc",
+    "配图\\图05_HSQC总览与重叠区.png": "b34d5798adcb934783607f8c5f235705b585753f495a528bc5e403923438787b",
+    "配图\\图06_二维谱中的相位与残留.png": "e430e36a79b55ffec58e85eeaafaeb5b63a1e25e486913f65f98b9f60d0fbbb4",
+    "配图\\图07_末端亚甲基的证据.png": "9882162a568ac77d4e5a1d787b67b323a5517a2a479bc859b2c50fde25b76be4",
+    "配图\\图08_乙酸酯的长程相关.png": "7746e83b8ed60cbd7762ec99ee5cbd587da78cab8d67510e700db9e5a2ff6786",
+    "配图\\图09_乙基片段的证据.png": "06eb59bfe03a56cfd817e525dec1b10b8e0d8a6cb775080dec15ddca7b394cf9",
+    "配图\\图10_第二部分得到的局部结构.png": "dc150bd7270efd90d4124cef45294eba0ed0f900a3d2e41b751a64cae917f533",
+    "配图\\图11_碳氢类型与氢数.png": "3651412de798fd4fcb027a3963d0068a6784232784a83b014907db234e7f89f8",
+    "配图\\图12_含氮片段与元素分配.png": "58b939b86a2a891fef562f833a500ee77b21e99cdefdb02fe5827c2123c0f384",
+    "配图\\图13_三段COSY氢链.png": "69b3890c220f1478b2d3507e405112028f5c2a9b43a2db36f91f72c37752cead",
+    "配图\\图14_含氧氢链两端的相关.png": "909d5c77aa10d0469f33d07089315ccb222d1bd53f9a5abc5792d943a5ba8aaf",
+    "配图\\图15_骨架甲基与季碳连接.png": "0a89c70559e5e1c1da303abeb49ed786ec9087750295a6fc08bbc9101b0e8364",
+    "配图\\图16_桥头配对与双键支点.png": "007f61ccc653e85d4ea6f28253f0471620f41f84f307f948862e2d794ecd04bc",
+    "配图\\图17_H桥接两端的比较.png": "d6a19884ad5e5b54ee1d616507d6c4b57d5156c09c5847d5a1c978d712f2e7a2",
+    "配图\\图18_桥头两侧的长程联系.png": "1dcdfea2223e227d4b915d4cff8accbf8e0990fef2235635f65d5923b571264f",
+    "配图\\图19_桥头碳与骨架闭环.png": "75e62badc72ba2c5fa293ff6e658fad7d7dd3aed9fe9c974874d7242c7490d31",
+    "配图\\图20_双键连接与价态限制.png": "b49ff1bd8667cf04dd0303f030f9ba8dc1a1ebb0ea3d492bf09acdd8beed64a9",
+    "配图\\图21_骨架连接逐步合并.png": "a04c9c51c4be11e88f66e1167cdbe135c4f300e78c9900ea59f710d131c5e137",
+    "配图\\图22_字母标签与结构编号.png": "511b90985d6a7c025ddc1e45650215ac83b1f6dd985414b5f3c9956066206613",
+    "配图\\图23_六条独立闭合路线.png": "5d4d715cbefd0e51cc68965306b050015b64d35edae5c588bb5e731d9f727833",
+    "配图\\图24_中央短桥的三条闭合路径.png": "5737c974e5c1cec37672c9691076aa9aee2a967caf4fdd1bb3fba25dee0e2f4e",
+    "配图\\图25_含氮闭环使骨架位置联动.png": "faa58e2cbd156b4f618e0758a8835d35af9bb16389e8c34a9bb8ce7a2cc10338",
+    "配图\\图26_共同闭环固定的含氮侧骨架.png": "a96b1cbbd59fbc53ec894c0e14bf56243b76aca53912e1f1f082711f935ba921",
+    "配图\\图27_含氧桥笼内部的成组约束.png": "16828ae8703c1558986d84974b5ce7e641a7b17d2cd0f7d1051c0c11c8d144f6",
+    "配图\\图28_四类骨架相对排列总览.png": "75cb46fb3e29910788143dc9e0159097440d44d21ffe3f65a339f2ca236bf8ea",
+    "配图\\图29_桥笼取向A的两类骨架.png": "fe81601f54af5dd901e8b2991b009e34e86198d525b8913c78a0153b2b832cfd",
+    "配图\\图30_桥笼取向B的两类骨架.png": "1e611b7dedc5f04ce617d01d8dfdd227cd0ff522c5a22d6142709ae031c0b27b",
+    "配图\\图31_含氮桥闭合与不利骨架排列.png": "9b8d11b25856c777a8a79f51b1f60f57f761785fa3361f79dfc4f9f0db93549c",
+    "配图\\图32_环约束与后续读谱任务.png": "71f364dd1f04de3a685db7ceea2a7b08c5d6d6c282d0bda96c39907eee3d024f",
+    "配图\\图33_结构编号与选择性显示氢.png": "18bb452694c19f3cebb8ec46337ff01ab22a35cf7ef193e2225b604598211d9e",
+    "配图\\图34_骨架正面与AB视角总览.png": "a67fe5d516e6a67ce519119774502cfd753b5ea9a05366e6b092e178f6debc4d",
+    "配图\\图35_H1与H15的NOESY.png": "2336e8ae8557204feeb2b0dd22a2c01cb7dea7561de5e14bdb3b273ce6c99f59",
+    "配图\\图36_C18甲基与H5的空间参照与三维对照.png": "cb8ebdbe5f4d01a372fed5653f48e0b24daa2658ff57a6602a1ebd56e3235d26",
+    "配图\\图37_H5与H9的同侧联系与三维对照.png": "4b3037f2f5461ecfd6b7197b168cf17fb94662071d26e4a83e755f0b318e56c5",
+    "配图\\图38_H1与H5的空间联系与三维对照.png": "b5b34460229c3cf9176f7aa8b32f2d6525848fc7a1218b57ba5f0113a193f28b",
+    "配图\\图39_H1与H9的空间联系与三维对照.png": "f7b80af48f83a3256ff08c52c0f3b4862459a91f7615c5d4660e3a05976ef042",
+    "配图\\图40_H15与H7的空间联系与三维对照.png": "c80d4067fa9264de854369a9211154999c0543df3a0da066c3d255823d17f1f0",
+    "配图\\图41_H15与H14的空间联系与三维对照.png": "b013e3be8103a199142f8b7a7c063d7fe60cae5ca029dea8102a2b20c335d989",
+    "配图\\图42_相邻CH的主裂分.png": "1f0642783622ec09449be62f4b84c4ea0d0f80d4b6ade7ca5a4bd9499bf9d360",
+    "配图\\图43_H9与H11的邻位耦合与三维对照.png": "2e5aa2eab70ea760e07aff1f48ffbb51bdfa6c7a7b9098640dadd7e8d243686d",
+    "配图\\图44_含氧氢空间相关与构型.png": "47c170ff208acb60f7ee472adb9db2889a47215fc9f3eab26058afe043410e84",
+    "配图\\图45_H11与H20的模型配对与三维对照.png": "eb78acc0438a88bb053bd128498a0a0f88e1716e67e045fc33d96cef87dc1dae",
+    "配图\\图46_H13与烯氢的模型配对与三维对照.png": "f6ff34d3f00eb002478b30e87d32e74e97ea482e2bef05e9540c1e45bc11f40b",
+    "配图\\图47_C13羟基的相对构型归属.png": "243633ef19343bd9afaf3e3498dccdd9c76604d50a97230c3ce132e0975579f1",
+    "配图\\图48_完整相对构型模型.png": "401fdb982a2f24ceabbd833c81684adf6e187e82e1577a6c2649df31234c0aae"
+  },
+  "page_layout": [
+    {
+      "page": 1,
+      "content_depth_pt": 510.25,
+      "items": []
+    },
+    {
+      "page": 2,
+      "content_depth_pt": 467.42,
+      "items": [
+        {
+          "figure": 1,
+          "left_pt": 48.2,
+          "bottom_pt": 476.13,
+          "height_pt": 215.42,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "content_depth_pt": 526.39,
+      "items": [
+        {
+          "figure": 2,
+          "left_pt": 48.2,
+          "bottom_pt": 435.76,
+          "height_pt": 323.59,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "content_depth_pt": 590.75,
+      "items": [
+        {
+          "table": 1,
+          "body_rows": 24,
+          "left_pt": 48.2,
+          "width_pt": 498.88
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "content_depth_pt": 592.25,
+      "items": [
+        {
+          "figure": 3,
+          "left_pt": 48.2,
+          "bottom_pt": 469.71,
+          "height_pt": 154.04,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "figure": 4,
+          "left_pt": 48.2,
+          "bottom_pt": 202.4,
+          "height_pt": 167.3,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "content_depth_pt": 522.35,
+      "items": [
+        {
+          "table": 2,
+          "body_rows": 17,
+          "left_pt": 48.2,
+          "width_pt": 498.88
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "content_depth_pt": 619.14,
+      "items": [
+        {
+          "figure": 5,
+          "left_pt": 48.2,
+          "bottom_pt": 561.1,
+          "height_pt": 198.25,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "figure": 6,
+          "left_pt": 48.2,
+          "bottom_pt": 188.81,
+          "height_pt": 184.99,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "content_depth_pt": 566.46,
+      "items": [
+        {
+          "figure": 7,
+          "left_pt": 48.2,
+          "bottom_pt": 292.89,
+          "height_pt": 326.46,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "content_depth_pt": 589.9,
+      "items": [
+        {
+          "figure": 8,
+          "left_pt": 48.2,
+          "bottom_pt": 388.65,
+          "height_pt": 167.3,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "content_depth_pt": 554.21,
+      "items": [
+        {
+          "figure": 9,
+          "left_pt": 48.2,
+          "bottom_pt": 459.34,
+          "height_pt": 300.01,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "content_depth_pt": 643.53,
+      "items": [
+        {
+          "figure": 10,
+          "left_pt": 48.2,
+          "bottom_pt": 593.47,
+          "height_pt": 165.88,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "table": 3,
+          "body_rows": 5,
+          "left_pt": 48.2,
+          "width_pt": 498.88
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "content_depth_pt": 589.46,
+      "items": [
+        {
+          "figure": 11,
+          "left_pt": 48.2,
+          "bottom_pt": 577.98,
+          "height_pt": 181.37,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "figure": 12,
+          "left_pt": 48.2,
+          "bottom_pt": 218.49,
+          "height_pt": 175.29,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "content_depth_pt": 509.6,
+      "items": []
+    },
+    {
+      "page": 14,
+      "content_depth_pt": 663.12,
+      "items": [
+        {
+          "figure": 13,
+          "left_pt": 48.2,
+          "bottom_pt": 504.23,
+          "height_pt": 255.12,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "figure": 14,
+          "left_pt": 48.2,
+          "bottom_pt": 144.83,
+          "height_pt": 175.2,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "content_depth_pt": 557.87,
+      "items": [
+        {
+          "figure": 15,
+          "left_pt": 48.2,
+          "bottom_pt": 250.08,
+          "height_pt": 219.47,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "content_depth_pt": 548.98,
+      "items": [
+        {
+          "figure": 16,
+          "left_pt": 48.2,
+          "bottom_pt": 272.27,
+          "height_pt": 267.28,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "content_depth_pt": 564.11,
+      "items": [
+        {
+          "figure": 17,
+          "left_pt": 48.2,
+          "bottom_pt": 376.34,
+          "height_pt": 163.21,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "content_depth_pt": 544.46,
+      "items": [
+        {
+          "figure": 18,
+          "left_pt": 48.2,
+          "bottom_pt": 263.49,
+          "height_pt": 292.46,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "content_depth_pt": 554.52,
+      "items": [
+        {
+          "figure": 19,
+          "left_pt": 48.2,
+          "bottom_pt": 508.23,
+          "height_pt": 251.12,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "content_depth_pt": 597.0,
+      "items": [
+        {
+          "figure": 20,
+          "left_pt": 48.2,
+          "bottom_pt": 530.7,
+          "height_pt": 228.65,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "table": 4,
+          "body_rows": 7,
+          "left_pt": 48.2,
+          "width_pt": 498.88
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "content_depth_pt": 506.45,
+      "items": [
+        {
+          "figure": 21,
+          "left_pt": 48.2,
+          "bottom_pt": 385.7,
+          "height_pt": 338.65,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "content_depth_pt": 682.16,
+      "items": [
+        {
+          "figure": 22,
+          "left_pt": 48.2,
+          "bottom_pt": 524.23,
+          "height_pt": 235.12,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "image"
+        },
+        {
+          "figure": 23,
+          "left_pt": 48.2,
+          "bottom_pt": 125.79,
+          "height_pt": 282.04,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "content_depth_pt": 675.72,
+      "items": [
+        {
+          "figure": 24,
+          "left_pt": 48.2,
+          "bottom_pt": 118.93,
+          "height_pt": 250.02,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "content_depth_pt": 486.51,
+      "items": [
+        {
+          "figure": 25,
+          "left_pt": 48.2,
+          "bottom_pt": 375.94,
+          "height_pt": 247.81,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "content_depth_pt": 481.6,
+      "items": [
+        {
+          "figure": 26,
+          "left_pt": 111.48,
+          "bottom_pt": 404.35,
+          "height_pt": 355.0,
+          "width_pt": 372.32,
+          "caption_width_pt": 372.32,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "content_depth_pt": 505.23,
+      "items": [
+        {
+          "figure": 27,
+          "left_pt": 48.2,
+          "bottom_pt": 519.57,
+          "height_pt": 239.78,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "table": 5,
+          "body_rows": 3,
+          "left_pt": 48.2,
+          "width_pt": 498.88
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "content_depth_pt": 563.9,
+      "items": [
+        {
+          "figure": 28,
+          "left_pt": 100.99,
+          "bottom_pt": 257.35,
+          "height_pt": 350.0,
+          "width_pt": 393.3,
+          "caption_width_pt": 393.3,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "content_depth_pt": 562.5,
+      "items": [
+        {
+          "figure": 29,
+          "left_pt": 114.38,
+          "bottom_pt": 326.55,
+          "height_pt": 365.0,
+          "width_pt": 366.52,
+          "caption_width_pt": 366.52,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "content_depth_pt": 562.5,
+      "items": [
+        {
+          "figure": 30,
+          "left_pt": 114.38,
+          "bottom_pt": 394.35,
+          "height_pt": 365.0,
+          "width_pt": 366.52,
+          "caption_width_pt": 366.52,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "content_depth_pt": 496.1,
+      "items": [
+        {
+          "figure": 31,
+          "left_pt": 74.41,
+          "bottom_pt": 409.35,
+          "height_pt": 350.0,
+          "width_pt": 446.45,
+          "caption_width_pt": 446.45,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "content_depth_pt": 516.9,
+      "items": [
+        {
+          "figure": 32,
+          "left_pt": 114.13,
+          "bottom_pt": 409.35,
+          "height_pt": 350.0,
+          "width_pt": 367.01,
+          "caption_width_pt": 367.01,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "content_depth_pt": 585.29,
+      "items": [
+        {
+          "figure": 33,
+          "left_pt": 48.2,
+          "bottom_pt": 524.23,
+          "height_pt": 235.12,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "image"
+        },
+        {
+          "figure": 34,
+          "left_pt": 48.2,
+          "bottom_pt": 257.66,
+          "height_pt": 204.67,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "content_depth_pt": 701.03,
+      "items": [
+        {
+          "figure": 35,
+          "left_pt": 48.2,
+          "bottom_pt": 565.28,
+          "height_pt": 194.07,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "figure": 36,
+          "left_pt": 63.14,
+          "bottom_pt": 171.62,
+          "height_pt": 277.26,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "content_depth_pt": 703.53,
+      "items": [
+        {
+          "figure": 37,
+          "left_pt": 63.14,
+          "bottom_pt": 481.88,
+          "height_pt": 277.47,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        },
+        {
+          "figure": 38,
+          "left_pt": 63.14,
+          "bottom_pt": 104.42,
+          "height_pt": 277.47,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "content_depth_pt": 510.87,
+      "items": [
+        {
+          "figure": 39,
+          "left_pt": 63.14,
+          "bottom_pt": 397.68,
+          "height_pt": 277.47,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "content_depth_pt": 474.97,
+      "items": [
+        {
+          "figure": 40,
+          "left_pt": 63.14,
+          "bottom_pt": 414.08,
+          "height_pt": 277.47,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "content_depth_pt": 491.37,
+      "items": [
+        {
+          "figure": 41,
+          "left_pt": 63.14,
+          "bottom_pt": 481.88,
+          "height_pt": 277.47,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "content_depth_pt": 620.18,
+      "items": [
+        {
+          "figure": 42,
+          "left_pt": 48.2,
+          "bottom_pt": 594.94,
+          "height_pt": 164.41,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        },
+        {
+          "figure": 43,
+          "left_pt": 63.14,
+          "bottom_pt": 201.07,
+          "height_pt": 277.47,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "content_depth_pt": 417.37,
+      "items": [
+        {
+          "figure": 44,
+          "left_pt": 48.2,
+          "bottom_pt": 403.88,
+          "height_pt": 287.67,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "content_depth_pt": 434.9,
+      "items": [
+        {
+          "figure": 45,
+          "left_pt": 63.14,
+          "bottom_pt": 424.45,
+          "height_pt": 283.5,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "content_depth_pt": 683.49,
+      "items": [
+        {
+          "figure": 46,
+          "left_pt": 63.14,
+          "bottom_pt": 481.88,
+          "height_pt": 277.47,
+          "width_pt": 469.0,
+          "caption_width_pt": 469.0,
+          "asset": "image"
+        },
+        {
+          "figure": 47,
+          "left_pt": 48.2,
+          "bottom_pt": 124.46,
+          "height_pt": 208.23,
+          "width_pt": 498.88,
+          "caption_width_pt": 498.88,
+          "asset": "vector_pdf"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "content_depth_pt": 557.46,
+      "items": [
+        {
+          "table": 6,
+          "body_rows": 4,
+          "left_pt": 48.2,
+          "width_pt": 498.88
+        },
+        {
+          "figure": 48,
+          "left_pt": 148.64,
+          "bottom_pt": 250.49,
+          "height_pt": 287.21,
+          "width_pt": 298.0,
+          "caption_width_pt": 298.0,
+          "asset": "image"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "content_depth_pt": 421.35,
+      "items": [
+        {
+          "table": 7,
+          "body_rows": 7,
+          "left_pt": 48.2,
+          "width_pt": 498.88
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "content_depth_pt": 697.05,
+      "items": [
+        {
+          "table": 8,
+          "body_rows": 24,
+          "left_pt": 48.2,
+          "width_pt": 498.88
+        }
+      ]
+    }
+  ]
+}

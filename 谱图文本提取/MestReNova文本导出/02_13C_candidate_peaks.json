@@ -1,0 +1,89 @@
+{
+  "method": "MestReNova Peaks(spectrum, full-scale region); existing recorded peaks are used when present, otherwise automatically detected",
+  "threshold": 0,
+  "region": {
+    "fromX": -18.195416734015488,
+    "toX": 218.44615267534084,
+    "fromY": -1604.7033776463159,
+    "toY": 27835.767588349794
+  },
+  "count": 4,
+  "peaks": [
+    {
+      "id": "{99d188b1-48d4-4aaf-b272-64603d5309ed}",
+      "shift_ppm": [
+        77.36295733669924
+      ],
+      "width_ppm": [
+        0.02523223926327847
+      ],
+      "intensity": 15859.870097312787,
+      "annotation": "CHCl3",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{ca1e2da5-5f31-4239-aaed-9f75d08d36f5}",
+      "shift_ppm": [
+        29.83316349152511
+      ],
+      "width_ppm": [
+        0.03084102629800867
+      ],
+      "intensity": 3485.5072254705683,
+      "annotation": "Oil",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{8f3cd729-b77f-4524-972f-f6699aa30262}",
+      "shift_ppm": [
+        1.151886674778762
+      ],
+      "width_ppm": [
+        0.01677374696654866
+      ],
+      "intensity": 23459.937350132284,
+      "annotation": "Impurity",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{958e5ab3-4684-46d4-9436-f29c22f529ff}",
+      "shift_ppm": [
+        -0.24083030855284893
+      ],
+      "width_ppm": [
+        0.024852072771022467
+      ],
+      "intensity": 258.19720458984375,
+      "annotation": "TMS",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+data_task_molecule_display
+_audit_creation_method 'Computed molecular model; proper rigid rotation for a clearer view'
+_chemical_name_common 'Task molecule, approximate relative-configuration model'
+_chemical_formula_sum 'C24 H35 N O5'
+_chemical_formula_weight 417.5460
+_chemical_special_details
+;
+Approximate isolated-molecule coordinates for visualisation and geometric comparison.
+The adopted full relative-configuration model is used, including the preferred C13-OH orientation.
+Atom coordinates are calculated; the coordinate model does not determine absolute configuration.
+Carbon-bound H coordinates are omitted for a clearer display; their counts remain in _atom_site_attached_hydrogens.
+;
+_cell_length_a 20.000000
+_cell_length_b 20.000000
+_cell_length_c 20.000000
+_cell_angle_alpha 90.000000
+_cell_angle_beta 90.000000
+_cell_angle_gamma 90.000000
+_cell_volume 8000.000000
+_cell_formula_units_Z 1
+_cell_special_details
+;
+The orthogonal P1 cell is an artificial container for one isolated molecule.
+These cell dimensions are not experimental lattice parameters and do not predict crystal packing.
+;
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_Cartn_x
+_atom_site_Cartn_y
+_atom_site_Cartn_z
+_atom_site_occupancy
+_atom_site_calc_flag
+_atom_site_attached_hydrogens
+_atom_site_chemical_conn_number
+O2 O 0.477335633 0.282396160 0.519079016 9.5467127 5.6479232 10.3815803 1.0 calc 0 1
+C23 C 0.500140811 0.323618772 0.558008062 10.0028162 6.4723754 11.1601612 1.0 calc 0 2
+O1 O 0.490220054 0.390886257 0.555595675 9.8044011 7.8177251 11.1119135 1.0 calc 0 3
+C1 C 0.448422856 0.415657708 0.502234265 8.9684571 8.3131542 10.0446853 1.0 calc 1 4
+C2 C 0.375340900 0.404922567 0.522110063 7.5068180 8.0984513 10.4422013 1.0 calc 2 5
+C3 C 0.327274775 0.443079115 0.477289572 6.5454955 8.8615823 9.5457914 1.0 calc 2 6
+C4 C 0.343737062 0.518347951 0.470514039 6.8747412 10.3669590 9.4102808 1.0 calc 0 7
+C18 C 0.291928063 0.549046161 0.422343891 5.8385613 10.9809232 8.4468778 1.0 calc 3 8
+C5 C 0.415328845 0.526466492 0.442329964 8.3065769 10.5293298 8.8465993 1.0 calc 1 9
+C6 C 0.439862960 0.600222898 0.446761271 8.7972592 12.0044580 8.9352254 1.0 calc 2 10
+C7 C 0.490332831 0.598648916 0.505217018 9.8066566 11.9729783 10.1043404 1.0 calc 1 11
+C8 C 0.559473639 0.571073857 0.482734089 11.1894728 11.4214771 9.6546818 1.0 calc 0 12
+C9 C 0.537929189 0.500260998 0.458195003 10.7585838 10.0052200 9.1639001 1.0 calc 1 13
+C10 C 0.466120145 0.489066473 0.488720904 9.3224029 9.7813295 9.7744181 1.0 calc 0 14
+C20 C 0.463270814 0.538444786 0.548135474 9.2654163 10.7688957 10.9627095 1.0 calc 1 15
+N1 N 0.398177011 0.544928533 0.581905940 7.9635402 10.8985707 11.6381188 1.0 calc 0 16
+C21 C 0.401308118 0.593151252 0.637277434 8.0261624 11.8630250 12.7455487 1.0 calc 2 17
+C22 C 0.341949080 0.588032753 0.684878678 6.8389816 11.7606551 13.6975736 1.0 calc 3 18
+C19 C 0.339502584 0.554792688 0.538931499 6.7900517 11.0958538 10.7786300 1.0 calc 2 19
+C11 C 0.597441226 0.452754316 0.466142840 11.9488245 9.0550863 9.3228568 1.0 calc 1 20
+O3 O 0.593868762 0.403423115 0.414797945 11.8773752 8.0684623 8.2959589 1.0 calc 0 21
+C12 C 0.663340245 0.494665600 0.459804649 13.2668049 9.8933120 9.1960930 1.0 calc 1 22
+C13 C 0.674034420 0.531041605 0.526513370 13.4806884 10.6208321 10.5302674 1.0 calc 1 23
+O4 O 0.690229419 0.484364016 0.577818098 13.8045884 9.6872803 11.5563620 1.0 calc 0 24
+C14 C 0.609333393 0.568656058 0.544269572 12.1866679 11.3731212 10.8853914 1.0 calc 2 25
+C16 C 0.656676387 0.550765204 0.407681847 13.1335277 11.0153041 8.1536369 1.0 calc 0 26
+C17 C 0.694858738 0.553689502 0.352524106 13.8971748 11.0737900 7.0504821 1.0 calc 2 27
+C15 C 0.602258183 0.602220406 0.425209032 12.0451637 12.0444081 8.5041806 1.0 calc 1 28
+O5 O 0.566118208 0.618606126 0.366763875 11.3223642 12.3721225 7.3352775 1.0 calc 0 29
+C24 C 0.544185650 0.306769716 0.616212808 10.8837130 6.1353943 12.3242562 1.0 calc 3 30
+H_O3 H 0.630497287 0.372231109 0.422059430 12.6099457 7.4446222 8.4411886 1.0 calc 0 31
+H_O4 H 0.699463606 0.509787883 0.618310833 13.9892721 10.1957577 12.3662167 1.0 calc 0 32
+H_O5 H 0.564169879 0.578899747 0.338700644 11.2833976 11.5779949 6.7740129 1.0 calc 0 33
+
+loop_
+_chemical_conn_atom_number
+_chemical_conn_atom_type_symbol
+_chemical_conn_atom_display
+1 O O2
+2 C C23
+3 O O1
+4 C C1
+5 C C2
+6 C C3
+7 C C4
+8 C C18
+9 C C5
+10 C C6
+11 C C7
+12 C C8
+13 C C9
+14 C C10
+15 C C20
+16 N N1
+17 C C21
+18 C C22
+19 C C19
+20 C C11
+21 O O3
+22 C C12
+23 C C13
+24 O O4
+25 C C14
+26 C C16
+27 C C17
+28 C C15
+29 O O5
+30 C C24
+31 H H_O3
+32 H H_O4
+33 H H_O5
+
+loop_
+_chemical_conn_bond_atom_1
+_chemical_conn_bond_atom_2
+_chemical_conn_bond_type
+1 2 doub
+2 3 sing
+4 5 sing
+5 6 sing
+6 7 sing
+7 8 sing
+7 9 sing
+9 10 sing
+10 11 sing
+11 12 sing
+12 13 sing
+13 14 sing
+14 15 sing
+15 16 sing
+16 17 sing
+17 18 sing
+16 19 sing
+13 20 sing
+20 21 sing
+20 22 sing
+22 23 sing
+23 24 sing
+23 25 sing
+22 26 sing
+26 27 doub
+26 28 sing
+28 29 sing
+2 30 sing
+14 4 sing
+19 7 sing
+14 9 sing
+15 11 sing
+12 25 sing
+28 12 sing
+4 3 sing
+21 31 sing
+24 32 sing
+29 33 sing
+
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+O2 C23 1.2222685 . .
+C23 O1 1.3607580 . .
+C1 C2 1.5298710 . .
+C2 C3 1.5198883 . .
+C3 C4 1.5469082 . .
+C4 C18 1.5423250 . .
+C4 C5 1.5473379 . .
+C5 C6 1.5571213 . .
+C6 C7 1.5448961 . .
+C7 C8 1.5551614 . .
+C8 C9 1.5595885 . .
+C9 C10 1.5765388 . .
+C10 C20 1.5461472 . .
+C20 N1 1.4723704 . .
+N1 C21 1.4698621 . .
+C21 C22 1.5251981 . .
+N1 C19 1.4678954 . .
+C9 C11 1.5312394 . .
+C11 O3 1.4258511 . .
+C11 C12 1.5670876 . .
+C12 C13 1.5346182 . .
+C13 O4 1.4245351 . .
+C13 C14 1.5383566 . .
+C12 C16 1.5373170 . .
+C16 C17 1.3429549 . .
+C16 C15 1.5383343 . .
+C15 O5 1.4128589 . .
+C23 C24 1.4982164 . .
+C10 C1 1.5342297 . .
+C19 C4 1.5526878 . .
+C10 C5 1.5659677 . .
+C20 C7 1.5746598 . .
+C8 C14 1.5847342 . .
+C15 C8 1.5632987 . .
+C1 O1 1.4433393 . .
+O3 H_O3 0.9731021 . .
+O4 H_O4 0.9739209 . .
+O5 H_O5 0.9732291 . .

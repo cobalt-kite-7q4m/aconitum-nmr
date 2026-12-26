@@ -1,0 +1,4714 @@
+{
+  "method": "MestReNova Peaks(spectrum, full-scale region) with empty recorded peak list in an unsaved copy",
+  "threshold": 0,
+  "region": {
+    "fromX": -4.091960307750921,
+    "toX": 16.392872214159024,
+    "fromY": -289042.2168460305,
+    "toY": 7931408.047065732
+  },
+  "original_peak_count": 8,
+  "count": 235,
+  "peaks": [
+    {
+      "id": "{082d7684-f991-46dd-81e5-81d20e58e907}",
+      "shift_ppm": [
+        9.79496506725317
+      ],
+      "width_ppm": [
+        0.002613977415051605
+      ],
+      "intensity": 2369.398861037694,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4ac0b5d8-7b54-4423-9b3a-18e440c15463}",
+      "shift_ppm": [
+        9.787772184041229
+      ],
+      "width_ppm": [
+        0.0030164508288121087
+      ],
+      "intensity": 2307.223550922172,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{ceafa04c-511b-4ea2-99d0-6d46cf3cb71c}",
+      "shift_ppm": [
+        8.683866136520649
+      ],
+      "width_ppm": [
+        0.0071229970964296245
+      ],
+      "intensity": 1928.354593794467,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{607a894e-22db-401e-a874-b47868b2bc46}",
+      "shift_ppm": [
+        8.08877441718587
+      ],
+      "width_ppm": [
+        0.0029545548640262606
+      ],
+      "intensity": 9221.943211998261,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a50ac956-7970-4450-b8d7-8dbeb5d0a86c}",
+      "shift_ppm": [
+        8.006056090621666
+      ],
+      "width_ppm": [
+        0.012743352168278455
+      ],
+      "intensity": 1798.4748058021921,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a8fdc99a-2edc-4f8b-8442-9c9cab0a0d92}",
+      "shift_ppm": [
+        7.985171782481552
+      ],
+      "width_ppm": [
+        0.006419858999051105
+      ],
+      "intensity": 1829.0869134176767,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{350b26a6-b14f-43b1-8e17-056b4237388a}",
+      "shift_ppm": [
+        7.851117272525384
+      ],
+      "width_ppm": [
+        0.004588112178034646
+      ],
+      "intensity": 10760.166646457768,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a5769cfd-8113-45c9-baef-d46f3a421d5d}",
+      "shift_ppm": [
+        7.843046127880552
+      ],
+      "width_ppm": [
+        0.004098674164715722
+      ],
+      "intensity": 6824.72080752776,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{218bc472-6fe6-4132-85b4-f72091fd23f3}",
+      "shift_ppm": [
+        7.835550077520684
+      ],
+      "width_ppm": [
+        0.004783100650083276
+      ],
+      "intensity": 7557.5376215666965,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9aef12b4-933d-469b-be01-9460453e560b}",
+      "shift_ppm": [
+        7.827546164796695
+      ],
+      "width_ppm": [
+        0.004614290251589692
+      ],
+      "intensity": 12279.290404175275,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e223222e-1110-4ff0-83eb-00042016bf53}",
+      "shift_ppm": [
+        7.79522935115235
+      ],
+      "width_ppm": [
+        0.008540822120636879
+      ],
+      "intensity": 2689.695751658751,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{86202846-ffed-4ae2-a2f9-f1c45916eeb0}",
+      "shift_ppm": [
+        7.77587892659875
+      ],
+      "width_ppm": [
+        0.01139786375547421
+      ],
+      "intensity": 3350.6434923857514,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8b99dd9f-7368-4cab-8d55-e3825e6ef180}",
+      "shift_ppm": [
+        7.741458016492503
+      ],
+      "width_ppm": [
+        0.004656271875871157
+      ],
+      "intensity": 4984.657577098165,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{247604e1-fbef-4a4e-98af-a669e3e45fe4}",
+      "shift_ppm": [
+        7.725013374337131
+      ],
+      "width_ppm": [
+        0.002187426366997033
+      ],
+      "intensity": 2222.5236468543953,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{1bd8dd49-f4d4-4cb2-ad70-d256d5275de5}",
+      "shift_ppm": [
+        7.7112953549843395
+      ],
+      "width_ppm": [
+        0.002942773392508821
+      ],
+      "intensity": 2947.717724635632,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4bec4482-4384-496d-94d6-85f3c3b9cd99}",
+      "shift_ppm": [
+        7.688831676598146
+      ],
+      "width_ppm": [
+        0.005665484820925719
+      ],
+      "intensity": 2583.7476721980956,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0c4f95f7-a6c7-48fa-8ec8-f7f12d2d289d}",
+      "shift_ppm": [
+        7.602845342312018
+      ],
+      "width_ppm": [
+        0.015160983614077044
+      ],
+      "intensity": 5179.334734767334,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{3d31f528-3592-4779-9fd3-f6d74421a18b}",
+      "shift_ppm": [
+        7.581448825924341
+      ],
+      "width_ppm": [
+        0.010179274911971035
+      ],
+      "intensity": 3038.158143870005,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{44586e33-96f2-409b-9460-9a2b7c15db7e}",
+      "shift_ppm": [
+        7.533266954895386
+      ],
+      "width_ppm": [
+        0.0048087077049005665
+      ],
+      "intensity": 10881.473626304654,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0e3b8bc5-db16-4dce-956e-de10b7dac7fb}",
+      "shift_ppm": [
+        7.519080950490733
+      ],
+      "width_ppm": [
+        0.002902036279542605
+      ],
+      "intensity": 30181.92564986234,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{08555def-b7ca-48b9-92f9-928b35795a8d}",
+      "shift_ppm": [
+        7.5115092763635785
+      ],
+      "width_ppm": [
+        0.005183721206245365
+      ],
+      "intensity": 12277.650491848453,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{eb42cc9d-9031-4407-bf75-2e0b8347194b}",
+      "shift_ppm": [
+        7.484460405951112
+      ],
+      "width_ppm": [
+        0.0029381134431181147
+      ],
+      "intensity": 9760.46836066994,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e44a103d-2474-4877-97c6-6dc32031b4ce}",
+      "shift_ppm": [
+        7.4763312308800955
+      ],
+      "width_ppm": [
+        0.004233303846265644
+      ],
+      "intensity": 9463.191727183217,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{96b595ff-bfdb-42d9-86c8-dc39e1312b39}",
+      "shift_ppm": [
+        7.468887804773537
+      ],
+      "width_ppm": [
+        0.003827359341595531
+      ],
+      "intensity": 8526.440531941953,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{53670213-6f4e-41c2-a3bf-1ca6910dca8f}",
+      "shift_ppm": [
+        7.460486624751471
+      ],
+      "width_ppm": [
+        0.0034383635880218116
+      ],
+      "intensity": 9215.115668706916,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c6cae98f-c83c-4523-91d4-a760d101b932}",
+      "shift_ppm": [
+        7.433332085943128
+      ],
+      "width_ppm": [
+        0.011553558639759064
+      ],
+      "intensity": 3178.8070335687125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{55f1ac8c-d38f-454b-bc98-a0dd601342f8}",
+      "shift_ppm": [
+        7.4084281586580305
+      ],
+      "width_ppm": [
+        0.0030419247904672334
+      ],
+      "intensity": 3535.400646351441,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a6243b3c-cef8-4f7c-a19b-1e4588cd171c}",
+      "shift_ppm": [
+        7.388826254883987
+      ],
+      "width_ppm": [
+        0.006462791258084857
+      ],
+      "intensity": 2288.3463893977682,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4444a04c-672b-4daa-bb0d-65199b0117e4}",
+      "shift_ppm": [
+        7.369746500617064
+      ],
+      "width_ppm": [
+        0.005738311224830205
+      ],
+      "intensity": 3577.8961393825784,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{af5c2f6b-1943-4133-b935-46ecb8ffd27f}",
+      "shift_ppm": [
+        7.3474753495976435
+      ],
+      "width_ppm": [
+        0.01685123950183369
+      ],
+      "intensity": 12614.273930040323,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{b183e9a1-8b35-466c-b06b-6257a80141e7}",
+      "shift_ppm": [
+        7.320343871722357
+      ],
+      "width_ppm": [
+        0.011177944319205213
+      ],
+      "intensity": 5453.645305019064,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{f1fa51cf-b4b9-44af-a4ef-fe5bd036cbf4}",
+      "shift_ppm": [
+        7.260028757941595
+      ],
+      "width_ppm": [
+        0.0027298800829146214
+      ],
+      "intensity": 5152762.149895443,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{86b849a7-3ac4-4125-96c7-b9d0382f7557}",
+      "shift_ppm": [
+        7.250634380536871
+      ],
+      "width_ppm": [
+        0.0086081568541493
+      ],
+      "intensity": 45896.0450377129,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{3ce81321-c140-44b9-8a33-08e8a2d829ef}",
+      "shift_ppm": [
+        7.133186191642965
+      ],
+      "width_ppm": [
+        0.003328140154055329
+      ],
+      "intensity": 5735.534767806226,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{1d613a67-ec10-4c4e-9ba8-ed2f4ef8da1b}",
+      "shift_ppm": [
+        7.127063780380486
+      ],
+      "width_ppm": [
+        0.004936887542025485
+      ],
+      "intensity": 6263.249526365642,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9f0276b4-5007-4f86-9ed2-5b15eb4399b5}",
+      "shift_ppm": [
+        7.111874115246581
+      ],
+      "width_ppm": [
+        0.004627368211449074
+      ],
+      "intensity": 6090.245137251966,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{fbd6b4e1-d822-43cf-aa6a-99b55cebc843}",
+      "shift_ppm": [
+        7.10553958440411
+      ],
+      "width_ppm": [
+        0.0039831961632022595
+      ],
+      "intensity": 5646.196013394609,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e2bc0602-cbfb-45b3-a063-008ed0845b88}",
+      "shift_ppm": [
+        7.084909402875978
+      ],
+      "width_ppm": [
+        0.014999958819611154
+      ],
+      "intensity": 2224.399412998997,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a2612b12-86a4-4e8f-85eb-785e5766a7d6}",
+      "shift_ppm": [
+        6.996137106603414
+      ],
+      "width_ppm": [
+        0.0029829898142577126
+      ],
+      "intensity": 28154.29565687447,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a379f768-0154-4f3d-8615-df21a4ebed05}",
+      "shift_ppm": [
+        6.981830570799598
+      ],
+      "width_ppm": [
+        0.005074386276984749
+      ],
+      "intensity": 3936.931582225584,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{7ec1e81a-855c-4c90-ab07-3066a36997f3}",
+      "shift_ppm": [
+        6.968240235814557
+      ],
+      "width_ppm": [
+        0.005432433929619867
+      ],
+      "intensity": 2836.073813381194,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{3fc36437-1136-4a58-b81d-5ef5788fd3ed}",
+      "shift_ppm": [
+        6.46100270090402
+      ],
+      "width_ppm": [
+        0.0027392014239609216
+      ],
+      "intensity": 10871.017059466929,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{dacda375-d11b-4ef2-a997-ee43daa916a1}",
+      "shift_ppm": [
+        5.719920880757928
+      ],
+      "width_ppm": [
+        0.007314213306711198
+      ],
+      "intensity": 8667.928764561339,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{cb9a79ec-bcae-43c7-aee3-ba956db67fcd}",
+      "shift_ppm": [
+        5.50299800817098
+      ],
+      "width_ppm": [
+        0.008175897286823632
+      ],
+      "intensity": 6369.721317804457,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4e68e6d2-34b7-49d1-bca2-ed609b600da6}",
+      "shift_ppm": [
+        5.431054368559828
+      ],
+      "width_ppm": [
+        0.005432912601296433
+      ],
+      "intensity": 23267.307867840882,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{f0e018cc-fbee-4587-a2c0-7f7bc26c206a}",
+      "shift_ppm": [
+        5.41924701489798
+      ],
+      "width_ppm": [
+        0.007965873372519158
+      ],
+      "intensity": 25940.716478627077,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{34477cd9-f486-4ce0-a67f-df8de658c047}",
+      "shift_ppm": [
+        5.403549608333314
+      ],
+      "width_ppm": [
+        0.005926625384771902
+      ],
+      "intensity": 23485.05945358455,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{32257fe5-e205-4451-8ff0-f4a22b3f2431}",
+      "shift_ppm": [
+        5.391701191243045
+      ],
+      "width_ppm": [
+        0.006442650354815017
+      ],
+      "intensity": 27712.73290244749,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{2de44c9b-cbde-45e6-8a51-2e2495934a2b}",
+      "shift_ppm": [
+        5.353340322322135
+      ],
+      "width_ppm": [
+        0.009653095141047138
+      ],
+      "intensity": 7015.442866004909,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{630984ed-f967-4134-b9f5-da61cb0746dc}",
+      "shift_ppm": [
+        5.311907645320303
+      ],
+      "width_ppm": [
+        0.0056627044008674505
+      ],
+      "intensity": 668511.0848184795,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{54b44e7d-34d3-4f30-a3b5-a7ab225f67d5}",
+      "shift_ppm": [
+        5.3092289223933875
+      ],
+      "width_ppm": [
+        0.004003780369119792
+      ],
+      "intensity": 222489.85479813252,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{09ae91de-8715-4cc1-9870-c576ede01487}",
+      "shift_ppm": [
+        5.307037661484651
+      ],
+      "width_ppm": [
+        0.005493354029868829
+      ],
+      "intensity": 650262.3769269425,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{cdcf6559-1123-468b-9ecf-8094c7c5e85c}",
+      "shift_ppm": [
+        5.295529207341983
+      ],
+      "width_ppm": [
+        0.006784518192754364
+      ],
+      "intensity": 386261.318678936,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{daefff1b-bca4-4903-a0df-b473f74b5cf8}",
+      "shift_ppm": [
+        5.279079635196757
+      ],
+      "width_ppm": [
+        0.007338350697204361
+      ],
+      "intensity": 354954.5276584168,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d6debeaf-6875-4b3b-ad4d-ee1448e4b885}",
+      "shift_ppm": [
+        5.268686602679069
+      ],
+      "width_ppm": [
+        0.007677065029583005
+      ],
+      "intensity": 353347.9036987174,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{15ec0c30-f559-4c0c-ab87-07f039b1cba1}",
+      "shift_ppm": [
+        5.252000028306343
+      ],
+      "width_ppm": [
+        0.007124800680950761
+      ],
+      "intensity": 312612.03621473757,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{bcef4d25-391a-423b-97e2-c5afec5838b0}",
+      "shift_ppm": [
+        5.1909347246929975
+      ],
+      "width_ppm": [
+        0.01333099130154893
+      ],
+      "intensity": 32061.449961780294,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{ebd15f15-5f92-403f-9ad4-8ed6399c98cc}",
+      "shift_ppm": [
+        5.170505852437454
+      ],
+      "width_ppm": [
+        0.01555991837214238
+      ],
+      "intensity": 15635.392394021035,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{fc89dee7-d569-4d37-88b0-cd227ab1a55a}",
+      "shift_ppm": [
+        5.130439326552904
+      ],
+      "width_ppm": [
+        0.005543590751956246
+      ],
+      "intensity": 606958.4817380221,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{91ff0ea2-b780-4782-a6fe-246874181d32}",
+      "shift_ppm": [
+        5.125115435123573
+      ],
+      "width_ppm": [
+        0.006445165131995124
+      ],
+      "intensity": 837673.5054547794,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a2e28a4e-8c5d-4125-b790-483acd11d756}",
+      "shift_ppm": [
+        5.102223926619402
+      ],
+      "width_ppm": [
+        0.01452937510039847
+      ],
+      "intensity": 68100.06859559484,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{5b680ed8-4985-4ac2-b0b8-015e3516ee70}",
+      "shift_ppm": [
+        5.09722267049137
+      ],
+      "width_ppm": [
+        0.006899720870859455
+      ],
+      "intensity": 28668.715570852106,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4823f39c-6572-4bca-af2b-0b0850ee2016}",
+      "shift_ppm": [
+        4.983979026429273
+      ],
+      "width_ppm": [
+        0.016127706694960116
+      ],
+      "intensity": 23812.88748071192,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9a27c5bf-a6a9-487e-9ef3-31917c47ae49}",
+      "shift_ppm": [
+        4.928956721103348
+      ],
+      "width_ppm": [
+        0.012718340294102548
+      ],
+      "intensity": 5822.340733939564,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{533b2fcb-17fd-4975-8f57-91ffbff662c7}",
+      "shift_ppm": [
+        4.9058376728051565
+      ],
+      "width_ppm": [
+        0.014436595773023558
+      ],
+      "intensity": 2129.502663201488,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{f3f70bcf-9766-4316-831e-916f6710eaeb}",
+      "shift_ppm": [
+        4.692197873337221
+      ],
+      "width_ppm": [
+        0.004215482901314653
+      ],
+      "intensity": 1799.373061089784,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9830fb5d-cfe2-4a6d-89af-62b2d4986cea}",
+      "shift_ppm": [
+        4.430208218142807
+      ],
+      "width_ppm": [
+        0.009522583290048434
+      ],
+      "intensity": 7169.093929478284,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{db4c9857-16f4-4e13-945a-d47a103dbd47}",
+      "shift_ppm": [
+        4.410566531351365
+      ],
+      "width_ppm": [
+        0.04090000095056011
+      ],
+      "intensity": 26758.51616440124,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{eb760a83-6e05-4f47-b5bf-477b048d1a10}",
+      "shift_ppm": [
+        4.315229107901796
+      ],
+      "width_ppm": [
+        0.0029346180798980673
+      ],
+      "intensity": 3739.987841671155,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9fb35cbe-a4f9-4262-a422-1ee8081904bd}",
+      "shift_ppm": [
+        4.2985845825463045
+      ],
+      "width_ppm": [
+        0.0034383635880218116
+      ],
+      "intensity": 9427.610323847275,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{dec4aae2-7284-40da-a58e-ada02bcac9ac}",
+      "shift_ppm": [
+        4.281836996164889
+      ],
+      "width_ppm": [
+        0.0039013426836987525
+      ],
+      "intensity": 4427.538105394743,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{ad04ec5c-9c30-4b37-9ff3-3d94f1712233}",
+      "shift_ppm": [
+        4.270621887727229
+      ],
+      "width_ppm": [
+        0.004505764077571324
+      ],
+      "intensity": 3212.357667890394,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0b42afc0-b338-450e-aa90-07a697613772}",
+      "shift_ppm": [
+        4.2616760180531745
+      ],
+      "width_ppm": [
+        0.0029554312633202147
+      ],
+      "intensity": 2081.156622637196,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0fc40f4c-6b43-43a0-8bf7-fded106c123f}",
+      "shift_ppm": [
+        4.244391017860944
+      ],
+      "width_ppm": [
+        0.006336024180760993
+      ],
+      "intensity": 4905.286649329662,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4ed6c22e-372a-426e-8558-c3c7788fd1b9}",
+      "shift_ppm": [
+        4.187881423658691
+      ],
+      "width_ppm": [
+        0.02285585934966364
+      ],
+      "intensity": 319917.64689363574,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{04e5ec8f-ccc2-4dea-90c3-9d765cf72d64}",
+      "shift_ppm": [
+        4.170033577290184
+      ],
+      "width_ppm": [
+        0.015696475734373827
+      ],
+      "intensity": 273814.8160633621,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{adf89ff8-239c-4f0f-9f1c-e4970859012c}",
+      "shift_ppm": [
+        4.123032909303
+      ],
+      "width_ppm": [
+        0.004881691026580478
+      ],
+      "intensity": 3431.952190309217,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{736ac319-95c2-4211-bf30-22af5f5fe558}",
+      "shift_ppm": [
+        4.104785907585075
+      ],
+      "width_ppm": [
+        0.0029829898142577126
+      ],
+      "intensity": 3064.894357907757,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{896f9a1e-0240-49c1-b73b-271b7b8617b1}",
+      "shift_ppm": [
+        4.0989662238932825
+      ],
+      "width_ppm": [
+        0.00827503927290128
+      ],
+      "intensity": 6075.49599821553,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{78d127ce-e534-4a5f-bc91-7e90006aa786}",
+      "shift_ppm": [
+        4.0106932455122095
+      ],
+      "width_ppm": [
+        0.009678966921975242
+      ],
+      "intensity": 144987.43836351452,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c0da5166-628d-4ca3-b821-916d770cba45}",
+      "shift_ppm": [
+        4.0066761682230405
+      ],
+      "width_ppm": [
+        0.028103993224955638
+      ],
+      "intensity": 487590.4725693095,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{29901168-909b-4c91-9c16-b6de4efe48fb}",
+      "shift_ppm": [
+        3.9896298924362825
+      ],
+      "width_ppm": [
+        0.006801845207177453
+      ],
+      "intensity": 387360.81879006984,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{aef51cbb-5b5a-408c-8f61-3b6eab7c83b2}",
+      "shift_ppm": [
+        3.9766287193042626
+      ],
+      "width_ppm": [
+        0.006218894865139679
+      ],
+      "intensity": 135875.5058582426,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e49c7a9d-170a-4a5c-8171-2c2a768406f7}",
+      "shift_ppm": [
+        3.869459889829917
+      ],
+      "width_ppm": [
+        0.004868891278784064
+      ],
+      "intensity": 4191.514541911359,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{32897fb9-ec81-461c-a388-7b30e7f31475}",
+      "shift_ppm": [
+        3.856032937935538
+      ],
+      "width_ppm": [
+        0.005850050946026811
+      ],
+      "intensity": 4807.02041244596,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{00df8c64-ff95-42f6-acd0-7300b90c470a}",
+      "shift_ppm": [
+        3.7758429779593854
+      ],
+      "width_ppm": [
+        0.010541022563872328
+      ],
+      "intensity": 16418.05621485486,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{5eaf55b5-edd9-4eec-ad6c-5744f4d89cb8}",
+      "shift_ppm": [
+        3.721908871292385
+      ],
+      "width_ppm": [
+        0.003740842875265606
+      ],
+      "intensity": 2398.537398129676,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{3b4b7be5-6757-4063-a598-1bce849f4b7e}",
+      "shift_ppm": [
+        3.6804219887952936
+      ],
+      "width_ppm": [
+        0.00819424681675877
+      ],
+      "intensity": 10738.67565100492,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{15e5cd0b-cea2-4437-ab2b-9e71e5bf64cf}",
+      "shift_ppm": [
+        3.6663525927020024
+      ],
+      "width_ppm": [
+        0.010383763513637298
+      ],
+      "intensity": 7462.986092814307,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{2cd154b6-89ca-4feb-8795-8d79566845c9}",
+      "shift_ppm": [
+        3.549236901356326
+      ],
+      "width_ppm": [
+        0.01294968104579643
+      ],
+      "intensity": 5030.245076145081,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{5cce8fda-dfba-4939-b48d-a338ee311d59}",
+      "shift_ppm": [
+        3.4757885089900067
+      ],
+      "width_ppm": [
+        0.002709778887535905
+      ],
+      "intensity": 6181.1485793482525,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{7d35c1cc-49ae-48c2-b393-21cc4fdb2699}",
+      "shift_ppm": [
+        3.3726881103444293
+      ],
+      "width_ppm": [
+        0.011432256285732443
+      ],
+      "intensity": 838689.6720992355,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0ce6c978-5557-4eb3-a25d-18ab6c02d45c}",
+      "shift_ppm": [
+        3.1919449321243887
+      ],
+      "width_ppm": [
+        0.013364786997800459
+      ],
+      "intensity": 3770.43738781714,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{7be53aee-8862-4d92-a8a0-476d7a419a9f}",
+      "shift_ppm": [
+        3.093072342963587
+      ],
+      "width_ppm": [
+        0.021705780058507457
+      ],
+      "intensity": 9391.294688476313,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d80c72c4-b34f-47e2-9be6-a5c6e1c6f692}",
+      "shift_ppm": [
+        3.069896715630168
+      ],
+      "width_ppm": [
+        0.023937325433814282
+      ],
+      "intensity": 9156.160130623739,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{78394a82-f889-458e-9966-56effcf8e46c}",
+      "shift_ppm": [
+        2.9165645307574857
+      ],
+      "width_ppm": [
+        0.008631436256298645
+      ],
+      "intensity": 217280.13439736827,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{11f9ec61-bff0-4009-ab6a-6929d29a760c}",
+      "shift_ppm": [
+        2.9076086974291084
+      ],
+      "width_ppm": [
+        0.01054508988029513
+      ],
+      "intensity": 269912.39493784716,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{bc4466e4-2abd-4e66-a39a-5a83292a3e7a}",
+      "shift_ppm": [
+        2.8944281644412975
+      ],
+      "width_ppm": [
+        0.01118800069302511
+      ],
+      "intensity": 255640.02487347924,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{adec9062-82c4-4539-a725-35196dae49df}",
+      "shift_ppm": [
+        2.8851045693613377
+      ],
+      "width_ppm": [
+        0.010070190965537717
+      ],
+      "intensity": 235021.01071597415,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9300ece7-846a-4183-9342-a5fc171dd3ba}",
+      "shift_ppm": [
+        2.7597323545398416
+      ],
+      "width_ppm": [
+        0.0569010439867262
+      ],
+      "intensity": 224210.28959900446,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{56c9b3fc-5f67-412c-9fd1-4b974f18e614}",
+      "shift_ppm": [
+        2.6945475610268024
+      ],
+      "width_ppm": [
+        0.006133552823285389
+      ],
+      "intensity": 21099.936810343275,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{fc788061-318f-43b0-aacc-882b243ce322}",
+      "shift_ppm": [
+        2.6630539053885234
+      ],
+      "width_ppm": [
+        0.012314364161061632
+      ],
+      "intensity": 11028.915776948994,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{f9b196d8-410f-4e1c-b593-d847c9cd40ed}",
+      "shift_ppm": [
+        2.6268767497333947
+      ],
+      "width_ppm": [
+        0.00521270420781221
+      ],
+      "intensity": 74478.48270220366,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a7f5e19b-b4c2-4525-a5f6-33506ec48896}",
+      "shift_ppm": [
+        2.57189776578898
+      ],
+      "width_ppm": [
+        0.005667165562670711
+      ],
+      "intensity": 52381.81285229834,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{b6219767-600b-4319-9307-c2e46616dbd7}",
+      "shift_ppm": [
+        2.5537677083071637
+      ],
+      "width_ppm": [
+        0.005126336410300843
+      ],
+      "intensity": 165628.91101830394,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{52c9ff63-0336-4239-90bf-69ec6e9c32bb}",
+      "shift_ppm": [
+        2.5417130820204155
+      ],
+      "width_ppm": [
+        0.005926625384771902
+      ],
+      "intensity": 80515.63774739133,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{50f2453f-f62e-4cfa-8e71-ab37e05a3b4c}",
+      "shift_ppm": [
+        2.5356033933904967
+      ],
+      "width_ppm": [
+        0.005614527601264547
+      ],
+      "intensity": 175972.47513912828,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8c035d32-69c2-46e0-b7fe-bee1fdf21e7a}",
+      "shift_ppm": [
+        2.523525953741633
+      ],
+      "width_ppm": [
+        0.0053900002566387205
+      ],
+      "intensity": 278094.16334176133,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{f59c3fb2-74aa-4d43-9d4f-8f55173e48ea}",
+      "shift_ppm": [
+        2.5177500161313713
+      ],
+      "width_ppm": [
+        0.004730726483536891
+      ],
+      "intensity": 59746.289011975925,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a9f9afe9-8171-473f-811f-1122651fef09}",
+      "shift_ppm": [
+        2.5054544493689948
+      ],
+      "width_ppm": [
+        0.005872951966566188
+      ],
+      "intensity": 278381.8951542753,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c78bf430-54ca-428e-bb39-36ef60e174a9}",
+      "shift_ppm": [
+        2.497151630377692
+      ],
+      "width_ppm": [
+        0.007989933657023572
+      ],
+      "intensity": 444834.3574217245,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0d2c7114-9fd3-4f8a-940e-b1ce8544d916}",
+      "shift_ppm": [
+        2.4874672113242284
+      ],
+      "width_ppm": [
+        0.006339481245735844
+      ],
+      "intensity": 140726.80849372022,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{5d1ca088-2a19-4899-a6c2-65cb899e23b5}",
+      "shift_ppm": [
+        2.469010840449408
+      ],
+      "width_ppm": [
+        0.008574987599411306
+      ],
+      "intensity": 547177.2561402685,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e7305789-c925-4929-9d5d-c39410769b86}",
+      "shift_ppm": [
+        2.4584349059386312
+      ],
+      "width_ppm": [
+        0.006473587387895123
+      ],
+      "intensity": 64032.23804329625,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{41e5603d-e8ba-4379-b0a5-4fe6f2913163}",
+      "shift_ppm": [
+        2.4492621911680743
+      ],
+      "width_ppm": [
+        0.007897194886991164
+      ],
+      "intensity": 63050.70819731953,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0f1b1ba0-c67f-4876-a71d-d2eb7c8d0123}",
+      "shift_ppm": [
+        2.4434311375545357
+      ],
+      "width_ppm": [
+        0.09071517207580428
+      ],
+      "intensity": 355762.26749133685,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{636a3480-c9c0-4606-9ec0-020f7b2821dc}",
+      "shift_ppm": [
+        2.4395219356729756
+      ],
+      "width_ppm": [
+        0.006152205403154671
+      ],
+      "intensity": 101680.74929041523,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4d2c802b-0186-4d68-aac2-7bdb173c9771}",
+      "shift_ppm": [
+        2.4304956438365046
+      ],
+      "width_ppm": [
+        0.0031171381228316322
+      ],
+      "intensity": 24864.787910099458,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{7c89d86c-7586-4cb5-b778-e96e6cabeac4}",
+      "shift_ppm": [
+        2.4217168122083974
+      ],
+      "width_ppm": [
+        0.006775036455775931
+      ],
+      "intensity": 406322.09400393284,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{2ad808aa-e9e5-46eb-a316-537cfc22b496}",
+      "shift_ppm": [
+        2.409805490824516
+      ],
+      "width_ppm": [
+        0.006646706973848487
+      ],
+      "intensity": 139800.02442045376,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{2be1d6cb-f807-4a82-a6b0-2974440d410f}",
+      "shift_ppm": [
+        2.4043465491845244
+      ],
+      "width_ppm": [
+        0.005248243884148809
+      ],
+      "intensity": 239082.73560599465,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e633d865-d9d2-4097-ab93-572f298c0bb0}",
+      "shift_ppm": [
+        2.3920585704447372
+      ],
+      "width_ppm": [
+        0.006274148917114236
+      ],
+      "intensity": 200799.97877997786,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{350db6e4-6b0f-4605-8a34-a652c18ea380}",
+      "shift_ppm": [
+        2.386530777754936
+      ],
+      "width_ppm": [
+        0.004176185739960797
+      ],
+      "intensity": 60796.13449853335,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d527053d-713d-4c1d-b08c-19c205e046a8}",
+      "shift_ppm": [
+        2.3821369728261033
+      ],
+      "width_ppm": [
+        0.006289303153537117
+      ],
+      "intensity": 61623.06361271585,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{94575b59-a197-4a1e-b22e-e21afcf0e185}",
+      "shift_ppm": [
+        2.3740618341587783
+      ],
+      "width_ppm": [
+        0.004760038508631324
+      ],
+      "intensity": 145056.5927495891,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{b059e3fe-43f1-4bda-8b36-fa0a0f357077}",
+      "shift_ppm": [
+        2.3564356662827515
+      ],
+      "width_ppm": [
+        0.0060923277664448276
+      ],
+      "intensity": 55394.310300180325,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{04c4ffff-f222-4812-8897-cb0dd85e1405}",
+      "shift_ppm": [
+        2.315403087911676
+      ],
+      "width_ppm": [
+        0.008252328681832719
+      ],
+      "intensity": 2626.7044159912457,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{cafa203f-e8c7-4545-9554-a3a064d9a452}",
+      "shift_ppm": [
+        2.2930653186401986
+      ],
+      "width_ppm": [
+        0.011110031022309267
+      ],
+      "intensity": 10642.811243292395,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4016168d-7143-44d6-bbd4-da2f40848df8}",
+      "shift_ppm": [
+        2.265750815753937
+      ],
+      "width_ppm": [
+        0.0031257850800198283
+      ],
+      "intensity": 11557.014649689489,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{cdae9b9a-d2ee-4441-98c8-ebf50c4c5d5c}",
+      "shift_ppm": [
+        2.2589595732437098
+      ],
+      "width_ppm": [
+        0.01002521831462571
+      ],
+      "intensity": 11131.864414746802,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d1f4ef3d-422a-408f-96e1-8c3aa0e33645}",
+      "shift_ppm": [
+        2.234019634207187
+      ],
+      "width_ppm": [
+        0.007489743964548713
+      ],
+      "intensity": 284339.5868000093,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c886bca4-d9ac-4afb-8010-20bc377312da}",
+      "shift_ppm": [
+        2.228074267454243
+      ],
+      "width_ppm": [
+        0.007669125574183001
+      ],
+      "intensity": 317483.0331379208,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e36a92b9-7ae1-4254-9a03-3823aadf335a}",
+      "shift_ppm": [
+        2.2109017656553065
+      ],
+      "width_ppm": [
+        0.0038939849779802563
+      ],
+      "intensity": 29738.940029856512,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{6bd94bcd-a08a-44b9-9f63-86aee68dfdb2}",
+      "shift_ppm": [
+        2.205976666833086
+      ],
+      "width_ppm": [
+        0.007363388041680602
+      ],
+      "intensity": 260558.96566514723,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0681b0de-b9e0-4371-b8f4-7b38c1161d9f}",
+      "shift_ppm": [
+        2.19997622847556
+      ],
+      "width_ppm": [
+        0.007638959015180482
+      ],
+      "intensity": 258674.5101896849,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{dee37bd6-0ed1-429b-8e5e-282b26bac598}",
+      "shift_ppm": [
+        2.181389845642792
+      ],
+      "width_ppm": [
+        0.012973564137434154
+      ],
+      "intensity": 218785.49896847518,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{437421f3-5ea8-49a4-9523-2ec4634afd29}",
+      "shift_ppm": [
+        2.171866006047204
+      ],
+      "width_ppm": [
+        0.00339391917197267
+      ],
+      "intensity": 107448.10011325381,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{2e3067ce-ecad-4c4b-bae3-2c3c8f46ab1f}",
+      "shift_ppm": [
+        2.1622682108035285
+      ],
+      "width_ppm": [
+        0.010247544681842493
+      ],
+      "intensity": 219639.78960364,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d50a3b2f-3bb5-4db2-a592-7f04d126b7b6}",
+      "shift_ppm": [
+        2.1480029178084377
+      ],
+      "width_ppm": [
+        0.010560640596144756
+      ],
+      "intensity": 230788.43725115925,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a7059a17-cea2-41b6-9c54-79a9000b2214}",
+      "shift_ppm": [
+        2.1284369315615317
+      ],
+      "width_ppm": [
+        0.010260776630782547
+      ],
+      "intensity": 235067.6011684806,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{2540a952-3684-4d7a-9933-ac1e18441df4}",
+      "shift_ppm": [
+        2.0990838965102387
+      ],
+      "width_ppm": [
+        0.0036732899324606345
+      ],
+      "intensity": 509831.0236660355,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{21dd8df1-fc1c-4912-a1a0-94485e0d5cdc}",
+      "shift_ppm": [
+        2.0942809441163215
+      ],
+      "width_ppm": [
+        0.004542516177637811
+      ],
+      "intensity": 31095.796010850983,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9dfa5b1c-ce10-4c31-b361-76cc4dd25d8a}",
+      "shift_ppm": [
+        2.0518267959828576
+      ],
+      "width_ppm": [
+        0.003348072368252024
+      ],
+      "intensity": 6396443.726190569,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{61475886-0e0e-49da-8322-2fb472b4db51}",
+      "shift_ppm": [
+        2.0466629199594553
+      ],
+      "width_ppm": [
+        0.003873137870910562
+      ],
+      "intensity": 418818.0786435144,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a2000aed-ee4a-4ce0-bdd4-87d2e1ceb647}",
+      "shift_ppm": [
+        2.041072543653224
+      ],
+      "width_ppm": [
+        0.005098564770028007
+      ],
+      "intensity": 248169.02353868817,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c7c88a2f-5600-49bf-9bf5-299f7acd3af8}",
+      "shift_ppm": [
+        2.0320894096488056
+      ],
+      "width_ppm": [
+        0.019194506313840433
+      ],
+      "intensity": 817380.3145142646,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8b9bcb18-5b8b-4f27-b03a-cf18f9f875c9}",
+      "shift_ppm": [
+        2.018752228770576
+      ],
+      "width_ppm": [
+        0.00864435535121045
+      ],
+      "intensity": 464067.8327201603,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{29f0f777-a8fc-4db7-ab20-d69893334506}",
+      "shift_ppm": [
+        2.0122277797581534
+      ],
+      "width_ppm": [
+        0.003676172617714979
+      ],
+      "intensity": 34407.83865777252,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{1b13c7f9-0af0-4b89-9e77-50d325e8032b}",
+      "shift_ppm": [
+        2.006414401547012
+      ],
+      "width_ppm": [
+        0.009741035197950797
+      ],
+      "intensity": 66773.9884671878,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{0b749054-9c94-4782-b10a-2c90f268a626}",
+      "shift_ppm": [
+        2.001665042584436
+      ],
+      "width_ppm": [
+        0.005476810092908729
+      ],
+      "intensity": 44602.29452945705,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{fb364e44-06a9-4ebe-92af-e9cb6e5b8908}",
+      "shift_ppm": [
+        1.9957175249063255
+      ],
+      "width_ppm": [
+        0.005389564938140322
+      ],
+      "intensity": 43727.92312596956,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{810f230c-d6fe-46b4-937c-9bb263aa4fc6}",
+      "shift_ppm": [
+        1.9726619951376256
+      ],
+      "width_ppm": [
+        0.011424205480748437
+      ],
+      "intensity": 16132.163211120314,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d618cc78-11fa-4022-ab39-0b7e727fb097}",
+      "shift_ppm": [
+        1.9377514525644335
+      ],
+      "width_ppm": [
+        0.011307570440774396
+      ],
+      "intensity": 6131.429513312174,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{ad0b97f7-47ea-4016-ad94-a2b8b0702236}",
+      "shift_ppm": [
+        1.901534964555638
+      ],
+      "width_ppm": [
+        0.007958298990384898
+      ],
+      "intensity": 522288.98662635125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{880af85b-6716-4f6f-b2d5-1c28f78a115a}",
+      "shift_ppm": [
+        1.8889577629229026
+      ],
+      "width_ppm": [
+        0.004274367347570406
+      ],
+      "intensity": 36578.60287464666,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{b11bdb1c-7a6d-4418-805b-20d7a90d0952}",
+      "shift_ppm": [
+        1.8703693906682453
+      ],
+      "width_ppm": [
+        0.009000867961424118
+      ],
+      "intensity": 592756.7697718181,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{bc0fd920-db31-4586-997d-3e0129102edf}",
+      "shift_ppm": [
+        1.7576338909981863
+      ],
+      "width_ppm": [
+        0.07239957579709558
+      ],
+      "intensity": 352305.6192858529,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{5562fc6a-cf00-4d2a-ac5c-12f8516f6a38}",
+      "shift_ppm": [
+        1.661560727008371
+      ],
+      "width_ppm": [
+        0.008865425120343244
+      ],
+      "intensity": 474630.704745971,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{b655e4ac-10d7-4b2b-aac5-8b259dfc099c}",
+      "shift_ppm": [
+        1.6370767586274309
+      ],
+      "width_ppm": [
+        0.009003611488599158
+      ],
+      "intensity": 465186.7884454832,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a7a712e4-fcfa-434b-831c-ae385aa24355}",
+      "shift_ppm": [
+        1.6000421969435639
+      ],
+      "width_ppm": [
+        0.007333690505829957
+      ],
+      "intensity": 130639.78974485361,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8ab25186-68b8-4cdc-b86d-d992b55f3cdc}",
+      "shift_ppm": [
+        1.593583835243728
+      ],
+      "width_ppm": [
+        0.007198413717222294
+      ],
+      "intensity": 153984.8937317902,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{20fec854-3493-4388-a754-fea78ab5b1aa}",
+      "shift_ppm": [
+        1.5878971264469657
+      ],
+      "width_ppm": [
+        0.006493297138501391
+      ],
+      "intensity": 146762.9889172378,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{5ba4d02d-509e-4afb-91f7-1b18d0c99088}",
+      "shift_ppm": [
+        1.5814381858607809
+      ],
+      "width_ppm": [
+        0.007525387044387462
+      ],
+      "intensity": 139801.7923273302,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{266712bd-d1d0-4114-9f9f-b9a43c4dfa13}",
+      "shift_ppm": [
+        1.56662799992061
+      ],
+      "width_ppm": [
+        0.006314799190902714
+      ],
+      "intensity": 171219.25092151057,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e3e65e31-dd3f-4dd8-80ea-d2737c6fc521}",
+      "shift_ppm": [
+        1.560184025447425
+      ],
+      "width_ppm": [
+        0.007911664614296975
+      ],
+      "intensity": 209614.6862228083,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{13d5ba08-095b-4b54-84df-ca1cdc2d6294}",
+      "shift_ppm": [
+        1.554308558029625
+      ],
+      "width_ppm": [
+        0.007257810415570941
+      ],
+      "intensity": 185783.82821316613,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c9d833c2-2a14-4c42-898e-e67739eccf65}",
+      "shift_ppm": [
+        1.547955333790274
+      ],
+      "width_ppm": [
+        0.007115320680328395
+      ],
+      "intensity": 162513.18147267486,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8af3d1f8-75ec-46a2-b798-9ba4f9a199ac}",
+      "shift_ppm": [
+        1.4950679442765202
+      ],
+      "width_ppm": [
+        0.004317129598428804
+      ],
+      "intensity": 4946.593731155445,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{bedb0ac4-0224-43db-bf30-be6e4d34fbed}",
+      "shift_ppm": [
+        1.4507698381240002
+      ],
+      "width_ppm": [
+        0.010121409304936298
+      ],
+      "intensity": 444564.80021977663,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d382fe01-b062-47dc-b5d2-9369f97d8114}",
+      "shift_ppm": [
+        1.4315361685423447
+      ],
+      "width_ppm": [
+        0.011611943150978975
+      ],
+      "intensity": 446901.29642697505,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d1ba7603-09ad-47f8-ad53-92da62b8361b}",
+      "shift_ppm": [
+        1.4192162804645485
+      ],
+      "width_ppm": [
+        0.0035434853779624698
+      ],
+      "intensity": 68182.8544977096,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9896bc61-691c-44a9-b8de-cd4ca7bcd42b}",
+      "shift_ppm": [
+        1.4150654426406335
+      ],
+      "width_ppm": [
+        0.003821107219446562
+      ],
+      "intensity": 26757.751884474485,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{99e37030-bd1d-4272-adfc-61b8c37a086c}",
+      "shift_ppm": [
+        1.4028964257781653
+      ],
+      "width_ppm": [
+        0.006006055289450355
+      ],
+      "intensity": 78375.35038463859,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8bde655e-a23d-4bc2-b01d-f1ef2e399c96}",
+      "shift_ppm": [
+        1.3974057070515407
+      ],
+      "width_ppm": [
+        0.008242494404042105
+      ],
+      "intensity": 107501.97943416737,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{66327362-817a-415a-b601-e76d6daf3009}",
+      "shift_ppm": [
+        1.3917403041710663
+      ],
+      "width_ppm": [
+        0.007746216322988494
+      ],
+      "intensity": 112732.48537478202,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{94ac8edf-1c7a-4c6d-9cf0-dd2d3e6e9185}",
+      "shift_ppm": [
+        1.3856145021502417
+      ],
+      "width_ppm": [
+        0.005926625384771902
+      ],
+      "intensity": 101177.17996237586,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{7fcb8be9-d802-497d-a766-f0fc96babcce}",
+      "shift_ppm": [
+        1.3703814051816168
+      ],
+      "width_ppm": [
+        0.005926625384771902
+      ],
+      "intensity": 186208.8028431139,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{03655157-9dfd-411f-b171-cb8327f8d7f6}",
+      "shift_ppm": [
+        1.3668191049526093
+      ],
+      "width_ppm": [
+        0.006969202269340773
+      ],
+      "intensity": 252020.23923198253,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{22484d81-bcb2-4a55-abe8-4c0d345a8f66}",
+      "shift_ppm": [
+        1.3629951426634503
+      ],
+      "width_ppm": [
+        0.00758931332144419
+      ],
+      "intensity": 169743.71207038438,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{de0af290-e872-4107-a4cb-eff4c358cf63}",
+      "shift_ppm": [
+        1.3567401813544953
+      ],
+      "width_ppm": [
+        0.008880985535737853
+      ],
+      "intensity": 318539.4757151222,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d49d5849-c52d-4eb2-9190-932c7ac70b38}",
+      "shift_ppm": [
+        1.3518605337217076
+      ],
+      "width_ppm": [
+        0.008044063381729524
+      ],
+      "intensity": 255666.2897903566,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{72907e55-319b-4b9f-847f-769993333937}",
+      "shift_ppm": [
+        1.3372123041072659
+      ],
+      "width_ppm": [
+        0.005108153546593579
+      ],
+      "intensity": 122464.91771415168,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{18f0336b-8d01-42a1-a5ea-0e22045e9386}",
+      "shift_ppm": [
+        1.3332782708472042
+      ],
+      "width_ppm": [
+        0.006283249706873557
+      ],
+      "intensity": 212783.44311617236,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c33db4ac-e83a-489e-b383-4cd00bc4b581}",
+      "shift_ppm": [
+        1.3244644274283577
+      ],
+      "width_ppm": [
+        0.006968095742356079
+      ],
+      "intensity": 315905.4237846649,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{53e6ce17-8c6d-4617-ba7c-805ee30a6686}",
+      "shift_ppm": [
+        1.3193988227794056
+      ],
+      "width_ppm": [
+        0.01061450279243461
+      ],
+      "intensity": 230095.6264418469,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8a9ad393-93b4-45e4-a4c6-aa940645988f}",
+      "shift_ppm": [
+        1.2932568963524746
+      ],
+      "width_ppm": [
+        0.0034674971964617396
+      ],
+      "intensity": 15555.470652098942,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{91edece5-9afc-4351-b033-e77fa4de0498}",
+      "shift_ppm": [
+        1.2778258812151422
+      ],
+      "width_ppm": [
+        0.12499204626037592
+      ],
+      "intensity": 80376.78146751023,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{93209239-9ef0-4638-81b8-9feb74407c72}",
+      "shift_ppm": [
+        1.2773825915031247
+      ],
+      "width_ppm": [
+        0.004753836537645494
+      ],
+      "intensity": 283018.7751113579,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{ef883e76-2903-4768-843b-db2f81243365}",
+      "shift_ppm": [
+        1.248383214690483
+      ],
+      "width_ppm": [
+        0.009458246216271208
+      ],
+      "intensity": 972722.2730649408,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{05e6ce81-5c7b-4cb0-9bd4-8447b0006b0c}",
+      "shift_ppm": [
+        1.2460474628644684
+      ],
+      "width_ppm": [
+        0.004663463727150928
+      ],
+      "intensity": 215430.50023771697,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{47dad738-a823-4f9c-a5c2-53c16aa03724}",
+      "shift_ppm": [
+        1.2359138530487523
+      ],
+      "width_ppm": [
+        0.0028638889209370924
+      ],
+      "intensity": 34203.9622961074,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c4cf06ed-0a1a-4e4b-ab70-d0f76d34a06e}",
+      "shift_ppm": [
+        1.2058503760680908
+      ],
+      "width_ppm": [
+        0.006136900295266014
+      ],
+      "intensity": 15450.628140994517,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{5f327a1a-8485-49e4-8127-06661e2898ca}",
+      "shift_ppm": [
+        1.1567377123354368
+      ],
+      "width_ppm": [
+        0.005412132855667985
+      ],
+      "intensity": 2597.057162345442,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d9f5d2db-ebb2-4e47-82fb-2f22d5bfe700}",
+      "shift_ppm": [
+        1.1376868198166015
+      ],
+      "width_ppm": [
+        0.005239842792475062
+      ],
+      "intensity": 3704.5830714298177,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{949bc2e5-a62a-43a3-ac28-a4be04fcc30d}",
+      "shift_ppm": [
+        1.126623822795104
+      ],
+      "width_ppm": [
+        0.007935502804126169
+      ],
+      "intensity": 4998.7870606982915,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4815fd8f-d686-42ba-bd46-f498fa003eff}",
+      "shift_ppm": [
+        1.1134095860060993
+      ],
+      "width_ppm": [
+        0.004063520604025777
+      ],
+      "intensity": 6792.866571347123,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d390968b-77e1-4480-bda4-79ccbd24f9a5}",
+      "shift_ppm": [
+        1.0684315652598013
+      ],
+      "width_ppm": [
+        0.005650116159906858
+      ],
+      "intensity": 1040596.5073633033,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{fec289ff-b41b-4e90-8029-96f94cff2671}",
+      "shift_ppm": [
+        1.056305534980682
+      ],
+      "width_ppm": [
+        0.006669703991558474
+      ],
+      "intensity": 261954.79811754933,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{1242617f-9077-4958-b6ab-e40c4cd49273}",
+      "shift_ppm": [
+        1.0506320374282314
+      ],
+      "width_ppm": [
+        0.005643987579356733
+      ],
+      "intensity": 2204118.4674063437,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{dae129cf-a02d-46e3-9f13-2f88a6414744}",
+      "shift_ppm": [
+        1.0458264925217378
+      ],
+      "width_ppm": [
+        0.00621093283243363
+      ],
+      "intensity": 384513.59847468673,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{50891746-8255-48c7-9efb-c3bd2bff1b08}",
+      "shift_ppm": [
+        1.0327643309415875
+      ],
+      "width_ppm": [
+        0.005926625384771902
+      ],
+      "intensity": 1046190.2212759333,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{819f3d63-6584-4948-b980-1fdcee945b40}",
+      "shift_ppm": [
+        1.0246989444341839
+      ],
+      "width_ppm": [
+        0.006801845207177453
+      ],
+      "intensity": 346325.1724763475,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{4a0546c2-a3b7-431a-ac58-2153cca1105f}",
+      "shift_ppm": [
+        1.0152599344934765
+      ],
+      "width_ppm": [
+        0.0076368087483221795
+      ],
+      "intensity": 357975.115418866,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d8d33271-7e86-4f07-a113-174375d78e24}",
+      "shift_ppm": [
+        1.0005415674372093
+      ],
+      "width_ppm": [
+        0.008140019292651877
+      ],
+      "intensity": 33439.0043349848,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{c00a78cc-73f1-40dd-8f6e-69f3a3b57798}",
+      "shift_ppm": [
+        0.9730084031114837
+      ],
+      "width_ppm": [
+        0.0024423821256358727
+      ],
+      "intensity": 3745.85510763052,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8d104e6d-ad40-49fc-8a49-a3db96bab3aa}",
+      "shift_ppm": [
+        0.9543580732648359
+      ],
+      "width_ppm": [
+        0.002781486412304999
+      ],
+      "intensity": 11991.145574387983,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{143bb5aa-47e0-4895-baea-4cf4fbc782a2}",
+      "shift_ppm": [
+        0.9460669197511425
+      ],
+      "width_ppm": [
+        0.004261827108417255
+      ],
+      "intensity": 5889.113805731934,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8021103c-1489-4398-9a58-2096e280d109}",
+      "shift_ppm": [
+        0.9357390412702666
+      ],
+      "width_ppm": [
+        0.0014736734010456255
+      ],
+      "intensity": 3926.6160927914325,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d9bff5af-52ed-47b7-a4e9-84be8a9c8e13}",
+      "shift_ppm": [
+        0.888800447596989
+      ],
+      "width_ppm": [
+        0.007933255822834238
+      ],
+      "intensity": 39844.25086207725,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{dc678d0f-2487-4c39-b2cf-7492804e942f}",
+      "shift_ppm": [
+        0.8827266471006361
+      ],
+      "width_ppm": [
+        0.0036081468302616784
+      ],
+      "intensity": 15188.028594349174,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a679b03d-e4e8-414a-83b9-c716c039da0d}",
+      "shift_ppm": [
+        0.8726180515704497
+      ],
+      "width_ppm": [
+        0.005926625384771902
+      ],
+      "intensity": 124884.45806066974,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{7792c132-729d-4aa2-9683-9f3fc815a1b3}",
+      "shift_ppm": [
+        0.8631653782019129
+      ],
+      "width_ppm": [
+        0.00460201374040627
+      ],
+      "intensity": 11150.185444712106,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{fed3baef-dc2f-477e-b496-7b50831c9c6e}",
+      "shift_ppm": [
+        0.8550767138171167
+      ],
+      "width_ppm": [
+        0.005972774481000266
+      ],
+      "intensity": 32809.04201213815,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8f6f5eeb-0eae-48ca-a933-9cb30cd51515}",
+      "shift_ppm": [
+        0.8463206674655748
+      ],
+      "width_ppm": [
+        0.013102919747812171
+      ],
+      "intensity": 22790.369593405718,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{1858ae1b-7d2d-4fab-81cf-7f9372cdfc60}",
+      "shift_ppm": [
+        0.8368657597840763
+      ],
+      "width_ppm": [
+        0.006007893421359819
+      ],
+      "intensity": 10835.758796596847,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8687ff81-a91f-4891-bc28-60a66d1cafb3}",
+      "shift_ppm": [
+        0.8153737074686009
+      ],
+      "width_ppm": [
+        0.008439619716053538
+      ],
+      "intensity": 49315.18189390681,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{8c5ebeb1-501d-42a2-babe-80164efe73c4}",
+      "shift_ppm": [
+        0.7980436180124122
+      ],
+      "width_ppm": [
+        0.0032577255441248085
+      ],
+      "intensity": 2143.1287947834867,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{2b4bc73d-8ebc-43e2-9ecd-5629d2e4b71f}",
+      "shift_ppm": [
+        0.7187975768136378
+      ],
+      "width_ppm": [
+        0.005926625384771902
+      ],
+      "intensity": 4367264.71355582,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{3fa2fbb9-a049-478f-bff1-662f65ab19a4}",
+      "shift_ppm": [
+        0.5608883313714667
+      ],
+      "width_ppm": [
+        0.0069093386563200765
+      ],
+      "intensity": 20213.196038430066,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{5bdfadfe-2645-4537-bbed-233e8bb24b78}",
+      "shift_ppm": [
+        0.2078333933299665
+      ],
+      "width_ppm": [
+        0.004533881937177038
+      ],
+      "intensity": 36246.348206249364,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a29cc75b-3656-4a08-900b-ee61833a8056}",
+      "shift_ppm": [
+        0.13846711958803462
+      ],
+      "width_ppm": [
+        0.003700745576355791
+      ],
+      "intensity": 5630.85619403448,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 1048576,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{aeef7be7-7c30-4f6e-939d-e4bc6a7a4d9f}",
+      "shift_ppm": [
+        0.12784955027584707
+      ],
+      "width_ppm": [
+        0.0029829898142577126
+      ],
+      "intensity": 7101.570846451496,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{e6243331-34f7-46b5-88a9-b149852b94c9}",
+      "shift_ppm": [
+        0.08597671881889604
+      ],
+      "width_ppm": [
+        0.0034638830057338943
+      ],
+      "intensity": 4373.859155757202,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{95fd0b3e-773e-4832-a0ac-3a337a7f3719}",
+      "shift_ppm": [
+        0.07945158188365833
+      ],
+      "width_ppm": [
+        0.002782772909637341
+      ],
+      "intensity": 134927.3725965875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{531af5f0-a75a-4766-b9f0-8942751fec26}",
+      "shift_ppm": [
+        0.07108025855962175
+      ],
+      "width_ppm": [
+        0.002818419689667392
+      ],
+      "intensity": 161055.46244856366,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{18079402-9948-4b39-85b1-a1eb6003b38b}",
+      "shift_ppm": [
+        0.06195138307420516
+      ],
+      "width_ppm": [
+        0.003450758107738716
+      ],
+      "intensity": 8712482.498783931,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{6d459ead-6c36-41f1-b1f7-cc69e2e7f7e2}",
+      "shift_ppm": [
+        0.05264631239957307
+      ],
+      "width_ppm": [
+        0.005846660035945117
+      ],
+      "intensity": 348206.2228757385,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{a63ac14d-87e7-4a7d-90c8-d68f0984e2ba}",
+      "shift_ppm": [
+        0.03751436146327424
+      ],
+      "width_ppm": [
+        0.0031257850800198283
+      ],
+      "intensity": 95932.48818128735,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{40b9ab5a-71f8-4a5e-95b6-fa9e42389fc9}",
+      "shift_ppm": [
+        0.033138262351246395
+      ],
+      "width_ppm": [
+        0.0015576289614748458
+      ],
+      "intensity": 4900.221240425575,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9a8d36d5-9c2a-4cc3-a58f-e820453c9f2f}",
+      "shift_ppm": [
+        0.0004703590378943895
+      ],
+      "width_ppm": [
+        0.002349801704559026
+      ],
+      "intensity": 22022.139284959623,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{14bb0ae5-c534-4c0f-a7f5-7e49f8500b27}",
+      "shift_ppm": [
+        -0.00780952219701326
+      ],
+      "width_ppm": [
+        0.002788597089027486
+      ],
+      "intensity": 1034872.8813189801,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{f501494a-06f0-467a-897e-73547d33eb41}",
+      "shift_ppm": [
+        -0.0122493526816088
+      ],
+      "width_ppm": [
+        0.002398439708779424
+      ],
+      "intensity": 43179.00874844165,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{d2514070-7cbb-4219-a30c-c73b5b8b95ea}",
+      "shift_ppm": [
+        -0.01620263052769482
+      ],
+      "width_ppm": [
+        0.005311385454763962
+      ],
+      "intensity": 42871.066382785146,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{369ed7bf-c3e0-477e-a4ad-c934ebdcd923}",
+      "shift_ppm": [
+        -0.08709402080955501
+      ],
+      "width_ppm": [
+        0.004526072695327527
+      ],
+      "intensity": 37679.69498962056,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    },
+    {
+      "id": "{9718a476-3701-4755-aad4-56089228e6cd}",
+      "shift_ppm": [
+        -0.15716404257888514
+      ],
+      "width_ppm": [
+        0.003716591976721832
+      ],
+      "intensity": 4483.8115804425515,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 4194304,
+      "mode": 1,
+      "mode_options": {
+        "method": "LSD",
+        "options": "Refinement: 2cycles; AutoEdit: yes"
+      }
+    }
+  ]
+}

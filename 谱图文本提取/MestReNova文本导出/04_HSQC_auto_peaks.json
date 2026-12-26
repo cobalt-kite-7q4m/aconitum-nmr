@@ -1,0 +1,894 @@
+{
+  "method": "MestReNova Peaks(spectrum, full-scale region) with empty recorded peak list in an unsaved copy",
+  "threshold": 472.8980712890625,
+  "region": {
+    "fromX": -0.8142969061513211,
+    "toX": 8.093940532353745,
+    "fromY": -6.94391175627972,
+    "toY": 157.74621297238872
+  },
+  "original_peak_count": 25,
+  "count": 40,
+  "peaks": [
+    {
+      "id": "{4551bf32-7516-4474-abb0-e3351f4834e6}",
+      "shift_ppm": [
+        0.1464654336042444,
+        0.0050517427914148726
+      ],
+      "width_ppm": [
+        1.2879371613764086,
+        0.030932149779911444
+      ],
+      "intensity": 882.6989135742188,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{445cbccd-d8e1-4785-97bc-0831d8c46834}",
+      "shift_ppm": [
+        1.113335050406603,
+        0.07478354270143502
+      ],
+      "width_ppm": [
+        1.3235301390980114,
+        0.03142468297705863
+      ],
+      "intensity": 5570.95654296875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{c2d1464f-e9d7-408e-8581-8045e99a1ef8}",
+      "shift_ppm": [
+        13.682640068837262,
+        1.0510287414417163
+      ],
+      "width_ppm": [
+        1.3325635554062847,
+        0.04249092862808897
+      ],
+      "intensity": 5427.0947265625,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{41c94d50-1707-49fb-a342-0049a5b93484}",
+      "shift_ppm": [
+        14.327219813372173,
+        0.8766992416666661
+      ],
+      "width_ppm": [
+        1.408288176637887,
+        0.04143544032547736
+      ],
+      "intensity": 734.9235229492188,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{76d095a0-8e65-4cf2-967b-31d4d76bf30b}",
+      "shift_ppm": [
+        20.12843751418632,
+        0.8418333417116559
+      ],
+      "width_ppm": [
+        1.7589175503762233,
+        0.0416779618983453
+      ],
+      "intensity": 582.0602416992188,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{668b8e63-087b-4157-88be-cecced1c8a7b}",
+      "shift_ppm": [
+        21.739886875523588,
+        2.0970057400920172
+      ],
+      "width_ppm": [
+        1.368891939123848,
+        0.03632901875705688
+      ],
+      "intensity": 739.9658813476562,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{cc2bd5ee-ad09-499e-b8c1-bb25628291e1}",
+      "shift_ppm": [
+        22.062176747791042,
+        2.0621398401370072
+      ],
+      "width_ppm": [
+        1.329708649777091,
+        0.022038343780935724
+      ],
+      "intensity": 10607.9814453125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{9a43b4f3-05f6-47e8-9367-9f083689b39c}",
+      "shift_ppm": [
+        23.673626109128303,
+        1.3473888910593015
+      ],
+      "width_ppm": [
+        1.3210500781996273,
+        0.054974057686906025
+      ],
+      "intensity": 1763.90966796875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{9fdb758c-0131-4e56-b204-899d2c44bca8}",
+      "shift_ppm": [
+        23.673626109128303,
+        2.1493045900245322
+      ],
+      "width_ppm": [
+        1.3592894668520579,
+        0.07349704547378796
+      ],
+      "intensity": 1284.08642578125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{78e0ed00-cffe-449d-aca6-e9e8c2f13a4c}",
+      "shift_ppm": [
+        24.640495725930666,
+        0.7198026918691207
+      ],
+      "width_ppm": [
+        0.6926879438767581,
+        0.02171051174546576
+      ],
+      "intensity": -848.0152587890625,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 2,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{c0218db8-59e0-4911-9245-dccb02dc022a}",
+      "shift_ppm": [
+        25.929655215000476,
+        0.7198026918691207
+      ],
+      "width_ppm": [
+        1.3334179778369055,
+        0.0221803708353943
+      ],
+      "intensity": 12560.9951171875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{070178eb-5564-450f-b9f0-f985b5128220}",
+      "shift_ppm": [
+        26.574234959535378,
+        2.0272739401819977
+      ],
+      "width_ppm": [
+        1.4045630191554808,
+        0.059496706146417874
+      ],
+      "intensity": 1631.245361328125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{8a4e8032-a172-4a95-8acf-9cb6a42a023f}",
+      "shift_ppm": [
+        26.574234959535378,
+        2.428231789664613
+      ],
+      "width_ppm": [
+        1.3010175741613912,
+        0.04614527203957195
+      ],
+      "intensity": 1124.521728515625,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{ba6b7ec0-db2c-438e-8dc0-37e9671a30d7}",
+      "shift_ppm": [
+        26.574234959535378,
+        2.463097689619623
+      ],
+      "width_ppm": [
+        1.2737375547720455,
+        0.0304244099354798
+      ],
+      "intensity": 1054.722412109375,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{1ab8ff82-fd02-4eb2-a847-84d1d106517a}",
+      "shift_ppm": [
+        29.79713368220991,
+        1.2602241411717765
+      ],
+      "width_ppm": [
+        1.403600440949683,
+        0.03215586008550171
+      ],
+      "intensity": 5693.06201171875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{ea916350-4e63-4c59-b0e3-9dbb425c36df}",
+      "shift_ppm": [
+        30.11942355447736,
+        1.3822547910143115
+      ],
+      "width_ppm": [
+        1.1887965673806014,
+        0.02970088559055241
+      ],
+      "intensity": 477.19464111328125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{cd0addab-5beb-41fc-a68f-00e1272abce5}",
+      "shift_ppm": [
+        30.441713426744812,
+        1.4171206909693217
+      ],
+      "width_ppm": [
+        1.4721337004422557,
+        0.027313681564804022
+      ],
+      "intensity": 710.4763793945312,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{fa01c55e-20dc-4d40-a33a-2df78a979fc6}",
+      "shift_ppm": [
+        32.05316278808208,
+        1.033595791464211
+      ],
+      "width_ppm": [
+        1.3420153659466392,
+        0.06425705248834479
+      ],
+      "intensity": 2081.480224609375,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{d7349ae7-13e1-4efe-809c-0ba463eca323}",
+      "shift_ppm": [
+        32.05316278808208,
+        1.9052432903394625
+      ],
+      "width_ppm": [
+        1.3552655570259697,
+        0.06692759183228143
+      ],
+      "intensity": 1860.7451171875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{62d130c2-fea3-4696-9b76-0e2fd041ad2a}",
+      "shift_ppm": [
+        32.37545266034954,
+        1.2427911911942715
+      ],
+      "width_ppm": [
+        1.0585696863151166,
+        0.025105779415525813
+      ],
+      "intensity": 539.8729858398438,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{6eb420c7-484b-4280-b9c0-1c50562a60a8}",
+      "shift_ppm": [
+        38.17667036116368,
+        1.399687740991817
+      ],
+      "width_ppm": [
+        1.3727973616642204,
+        0.028685896006123306
+      ],
+      "intensity": 1162.9873046875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{cd67c024-5219-4997-a21e-6dabe3e97a88}",
+      "shift_ppm": [
+        38.49896023343114,
+        1.3648218410368067
+      ],
+      "width_ppm": [
+        1.336097317673567,
+        0.028858445105598485
+      ],
+      "intensity": 1832.99658203125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{ab1d9b58-ed69-44b1-a6d2-efddf7cdfe09}",
+      "shift_ppm": [
+        38.49896023343114,
+        1.5565842907893623
+      ],
+      "width_ppm": [
+        1.3455159810400548,
+        0.019188256827352194
+      ],
+      "intensity": 1872.4833984375,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{ef5cfe89-aa9e-4b5e-a133-11f1f4fe02f1}",
+      "shift_ppm": [
+        44.3001779342453,
+        2.916354389034754
+      ],
+      "width_ppm": [
+        1.349524887786318,
+        0.044084801952868756
+      ],
+      "intensity": 2926.566162109375,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{f71422c6-37c6-41d4-aad3-c043c8867a24}",
+      "shift_ppm": [
+        44.622467806512745,
+        2.0272739401819977
+      ],
+      "width_ppm": [
+        1.3287675918108357,
+        0.032688666924294084
+      ],
+      "intensity": 3554.7890625,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{1709c754-c855-484f-90cb-c79e69774a58}",
+      "shift_ppm": [
+        44.9447576787802,
+        1.6437490406768873
+      ],
+      "width_ppm": [
+        1.2947830905537865,
+        0.04994401688449546
+      ],
+      "intensity": 2601.586669921875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{2ff19762-f28e-4714-bf0a-8a19121faaa5}",
+      "shift_ppm": [
+        51.0682652518618,
+        1.451986590924332
+      ],
+      "width_ppm": [
+        1.332048862035046,
+        0.04057711480123843
+      ],
+      "intensity": 3015.80712890625,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{d1749e59-a3ca-46bc-94cc-3964a88e485f}",
+      "shift_ppm": [
+        51.0682652518618,
+        2.410798839687108
+      ],
+      "width_ppm": [
+        1.3335941111698648,
+        0.0639572970406052
+      ],
+      "intensity": 1731.389404296875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{fa40ad6b-893d-442a-9f6e-33c7da12efc2}",
+      "shift_ppm": [
+        51.0682652518618,
+        2.5328294895296435
+      ],
+      "width_ppm": [
+        1.3082209574891306,
+        0.06202914122007231
+      ],
+      "intensity": 1792.04052734375,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{412c70cd-a089-4972-bbc9-bfb11b9992ae}",
+      "shift_ppm": [
+        53.64658423000142,
+        5.304668535952942
+      ],
+      "width_ppm": [
+        1.2741463969727955,
+        0.029781829255517606
+      ],
+      "intensity": 704.3182983398438,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{30374cd9-df0f-4f57-af66-fe9db8a269de}",
+      "shift_ppm": [
+        57.19177282494341,
+        2.236469339912058
+      ],
+      "width_ppm": [
+        1.3345044215594921,
+        0.020535485427097797
+      ],
+      "intensity": 2610.430419921875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{052052f6-ce76-48f4-8971-f97695bd6bd6}",
+      "shift_ppm": [
+        57.51406269721086,
+        2.2016034399570477
+      ],
+      "width_ppm": [
+        1.3322099560525937,
+        0.018273336041832726
+      ],
+      "intensity": 1956.82958984375,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{dde0affa-e266-42fc-8dc6-9cb1bf1f4b0b}",
+      "shift_ppm": [
+        57.51406269721086,
+        2.480530639597128
+      ],
+      "width_ppm": [
+        1.328158978296914,
+        0.04865927852983371
+      ],
+      "intensity": 2385.74462890625,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{9db2f8c7-8f77-4e93-80a3-e14515774c62}",
+      "shift_ppm": [
+        66.53817912069954,
+        3.387044038427389
+      ],
+      "width_ppm": [
+        1.2983393124285254,
+        0.03109714128867073
+      ],
+      "intensity": 4012.85888671875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{47573850-326b-4860-bcc1-8c2637b4253c}",
+      "shift_ppm": [
+        68.47191835430426,
+        4.01463023761757
+      ],
+      "width_ppm": [
+        2.1153184330316193,
+        0.04999675221004592
+      ],
+      "intensity": 3202.260498046875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{ad38265e-d945-475e-8b7a-949f7047dde0}",
+      "shift_ppm": [
+        75.24000567192077,
+        5.287235585975437
+      ],
+      "width_ppm": [
+        1.2883726966806008,
+        0.061699427197159505
+      ],
+      "intensity": 1983.297607421875,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{c5f9cd31-a8c0-4c77-9ca0-c7b5f2677a88}",
+      "shift_ppm": [
+        76.85145503325805,
+        4.18895973739262
+      ],
+      "width_ppm": [
+        1.3156848641582546,
+        0.044169315730095166
+      ],
+      "intensity": 3592.0751953125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{0cf9c493-e205-4ca4-9c38-52d7b9d2edf2}",
+      "shift_ppm": [
+        77.49603477779294,
+        7.257158933433504
+      ],
+      "width_ppm": [
+        1.2609094286284768,
+        0.019821292331628652
+      ],
+      "intensity": 1138.544189453125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{f0ef386a-d509-4145-95cd-c93a970834bb}",
+      "shift_ppm": [
+        111.98105111041039,
+        5.130339036177891
+      ],
+      "width_ppm": [
+        1.3019939984014481,
+        0.021407748972278068
+      ],
+      "intensity": 4958.2939453125,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    },
+    {
+      "id": "{b19f8077-9f75-4092-8915-d1cf8bbd310b}",
+      "shift_ppm": [
+        111.98105111041039,
+        5.304668535952942
+      ],
+      "width_ppm": [
+        1.3036431338772223,
+        0.032073019861729515
+      ],
+      "intensity": 3781.09521484375,
+      "annotation": "",
+      "compound_label": "",
+      "type": 0,
+      "kind": 1,
+      "flags": 0,
+      "mode": 1,
+      "mode_options": {
+        "method": "Standard",
+        "options": "PP: {Apply: false, Sensitivity: 5, Parabolic: true, Noise Level: 10, PeakType: All, MaxPeaks: 1000, MergeMult: false, F2Max: 15, F1Max: 15}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+"""Typeset a Chinese chemistry manuscript without editing its source or images."""
+
+import argparse
+import hashlib
+import html
+import json
+import os
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+from PIL import Image
+from pypdf import PdfReader
+from reportlab.lib import colors, textsplit
+from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT, TA_RIGHT
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen.canvas import Canvas
+from reportlab.platypus import Paragraph, Table, TableStyle, paragraph
+
+
+IMAGE_LINE = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
+CAPTION = re.compile(r"图\s*(\d+)")
+TABLE_DIVIDER = re.compile(r":?-{3,}:?")
+CHEMICAL_INLINE = re.compile(
+    r"(?P<formula>(?<![A-Za-z0-9])(?:C24H35NO5|C22H33NO3|C22H33N|CHCl3|CH2|CH3)(?![A-Za-z0-9]))"
+    r"|(?P<isotope>(?<![A-Za-z0-9])(?:13C|1H)(?=\s+NMR\b))"
+    r"|(?P<shift>δ[CH])"
+    r"|(?P<latin>[A-Za-z0-9Α-Ωα-ωÅ−±×°⁻¹³][A-Za-z0-9Α-Ωα-ω+.,/%′\-–=−~°⁻¹³]*)"
+)
+
+
+@dataclass
+class Block:
+    kind: str
+    original: str
+    number: int = 0
+    file: Path | None = None
+    rows: tuple = ()
+    align: tuple = ()
+    flow: object = None
+    height: float = 0
+    space_before: float = 0
+    space_after: float = 0
+
+    @property
+    def extent(self):
+        return self.space_before + self.height + self.space_after
+
+
+def read_manuscript(source):
+    chunks = re.split(r"\n[ \t]*\n", source.read_text(encoding="utf-8-sig").strip())
+    blocks = []
+    figure_numbers = []
+    table_number = 0
+    index = 0
+    while index < len(chunks):
+        chunk = chunks[index].strip()
+        if chunk.startswith("|"):
+            cells = tuple(tuple(cell.strip() for cell in row[1:-1].split("|")) for row in chunk.splitlines())
+            if len(cells) < 3 or any(len(row) != len(cells[0]) for row in cells):
+                raise ValueError(f"Malformed table {table_number + 1}")
+            if not all(TABLE_DIVIDER.fullmatch(cell) for cell in cells[1]):
+                raise ValueError(f"Missing Markdown delimiter in table {table_number + 1}")
+            align = tuple(
+                TA_CENTER if cell.startswith(":") and cell.endswith(":")
+                else TA_RIGHT if cell.endswith(":") else TA_LEFT
+                for cell in cells[1]
+            )
+            table_number += 1
+            blocks.append(Block("table", chunk, table_number, rows=(cells[0], *cells[2:]), align=align))
+        elif match := IMAGE_LINE.fullmatch(chunk):
+            index += 1
+            caption = chunks[index].strip() if index < len(chunks) else ""
+            if not (label := CAPTION.match(caption)):
+                raise ValueError(f"Missing figure caption after {match[2]}")
+            number = int(label[1])
+            figure_numbers.append(number)
+            file = (source.parent / match[2]).resolve()
+            if not file.is_relative_to(source.parent.resolve()):
+                raise ValueError(f"Image is outside the manuscript folder: {match[2]}")
+            blocks.append(Block("figure", caption, number, file=file))
+        elif chunk.startswith("# ") and not blocks:
+            blocks.append(Block("title", chunk[2:]))
+        elif chunk.startswith("## ") and "\n" not in chunk:
+            blocks.append(Block("section", chunk[3:]))
+        elif chunk.startswith(("#", "!", "\x60", ">", "<")) or "\n" in chunk:
+            raise ValueError(f"Unsupported Markdown block: {chunk[:75]!r}")
+        else:
+            blocks.append(Block("body", chunk))
+        index += 1
+    if not blocks or blocks[0].kind != "title":
+        raise ValueError("The manuscript must start with a level-one title")
+    if figure_numbers != list(range(1, len(figure_numbers) + 1)):
+        raise ValueError("Figure labels must be in consecutive reading order")
+    return blocks
+
+
+def rich(text, latin="Times"):
+    parts = []
+    pos = 0
+    for match in CHEMICAL_INLINE.finditer(text):
+        parts.append(html.escape(text[pos:match.start()], quote=False))
+        token = match[0]
+        if match.lastgroup == "formula":
+            token = re.sub(r"\d+", r"<sub>\g<0></sub>", token)
+        elif match.lastgroup == "isotope":
+            token = f"<super>{token[:-1]}</super>{token[-1]}"
+        elif match.lastgroup == "shift":
+            token = f"δ<sub>{token[-1]}</sub>"
+        parts.append(f'<font name="{latin}">{token}</font>')
+        pos = match.end()
+    parts.append(html.escape(text[pos:], quote=False))
+    return "".join(parts)
+
+
+def register_fonts(settings):
+    font_dir = Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts"
+    for name, (file, face) in settings["fonts"].items():
+        path = font_dir / file
+        if not path.is_file():
+            raise FileNotFoundError(f"Font {name}: {path}")
+        pdfmetrics.registerFont(TTFont(name, str(path), subfontIndex=face))
+    punctuation = "，；：？！。、）》】〕〉”’"
+    paragraph.ALL_CANNOT_START += punctuation
+    textsplit.ALL_CANNOT_START += punctuation
+
+
+class Layout:
+    def __init__(self, settings):
+        self.settings = settings
+        self.width, self.height = A4
+        page = settings["page"]
+        self.margin = page["side_margin_pt"]
+        self.top = page["text_top_pt"]
+        self.bottom = page["text_bottom_pt"]
+        self.depth = self.top - self.bottom
+        self.span = self.width - 2 * self.margin
+        self.ink = colors.HexColor(settings["colors"]["ink"])
+        self.rule = colors.HexColor(settings["colors"]["rule"])
+        sizes = settings["type"]
+        body_size = sizes["body_pt"]
+        self.styles = {}
+        style_options = dict(
+            fontName="Song", textColor=self.ink, wordWrap="CJK",
+            allowOrphans=0, allowWidows=0,
+        )
+        self.styles["body"] = ParagraphStyle(
+            "Body", **style_options, fontSize=body_size,
+            leading=sizes["body_leading_pt"], alignment=TA_JUSTIFY,
+            firstLineIndent=2 * body_size,
+        )
+        self.styles["caption"] = ParagraphStyle(
+            "Caption", **style_options, fontSize=sizes["caption_pt"],
+            leading=sizes["caption_leading_pt"], alignment=TA_LEFT,
+        )
+        self.styles["cell"] = ParagraphStyle(
+            "Cell", **style_options, fontSize=sizes["table_pt"],
+            leading=sizes["table_leading_pt"],
+        )
+        self.styles["header"] = ParagraphStyle(
+            "TableHeader", parent=self.styles["cell"], fontName="Hei",
+        )
+        self.styles["title"] = ParagraphStyle(
+            "Title", parent=self.styles["body"], fontName="Hei",
+            fontSize=sizes["title_pt"], leading=31,
+            firstLineIndent=0, alignment=TA_CENTER,
+        )
+        self.styles["section"] = ParagraphStyle(
+            "Section", parent=self.styles["title"], textColor=self.ink,
+            fontSize=sizes["section_pt"], leading=20, alignment=TA_LEFT,
+        )
+
+    def prepare(self, blocks):
+        for block in blocks:
+            if block.kind == "figure":
+                label = CAPTION.match(block.original)
+                label_end = label.end()
+                markup = (
+                    f'<font name="Hei">{rich(block.original[:label_end], "TimesBold")}</font>'
+                    + "&nbsp;" + rich(block.original[label_end:].lstrip())
+                )
+                caption = Paragraph(markup, self.styles["caption"])
+                caption_height = caption.wrap(self.span, self.depth)[1]
+                with Image.open(block.file) as image:
+                    original_width, original_height = image.size
+                figure_options = self.settings["figures"]
+                max_height = figure_options["height_limit_overrides_pt"].get(
+                    str(block.number), figure_options["default_height_limit_pt"]
+                )
+                max_width = min(self.span, figure_options["width_overrides_pt"].get(str(block.number), self.span))
+                scale = min(max_width / original_width, max_height / original_height)
+                image_width, image_height = original_width * scale, original_height * scale
+                block.flow = (caption, caption_height, image_width, image_height)
+                block.height = image_height + 5 + caption_height
+                block.space_before, block.space_after = 4, 9
+            elif block.kind == "table":
+                block.flow = self.make_table(block)
+                block.height = block.flow.wrap(self.span, self.depth)[1]
+                block.space_before, block.space_after = 5, 9
+            else:
+                latin = "TimesBold" if block.kind in ("title", "section") else "Times"
+                block.flow = Paragraph(rich(block.original, latin), self.styles[block.kind])
+                block.height = block.flow.wrap(self.span, self.depth)[1]
+                if block.kind == "title":
+                    block.space_before, block.space_after = 8, 16
+                elif block.kind == "section":
+                    block.space_before, block.space_after = 8, 5
+                else:
+                    block.space_after = self.settings["type"]["body_after_pt"]
+            if block.extent > self.depth:
+                raise ValueError(f"Block too tall for a page: {block.kind} {block.number} {block.original[:40]}")
+
+    def make_table(self, block):
+        options = self.settings["tables"]
+        profiles = options["column_weights"]
+        weights = profiles[block.number - 1] if block.number <= len(profiles) else [1] * len(block.rows[0])
+        if len(weights) != len(block.rows[0]) or min(weights) <= 0:
+            raise ValueError(f"Table {block.number} width profile does not match its columns")
+        col_widths = [self.span * weight / sum(weights) for weight in weights]
+        long_table = len(block.rows) - 1 >= options["long_table_min_rows"]
+        prepared = []
+        for row_index, row in enumerate(block.rows):
+            key = "header" if row_index == 0 else "cell"
+            latin = "TimesBold" if row_index == 0 else "Times"
+            base = self.styles[key]
+            leading = options["long_table_leading_pt"] if long_table else base.leading
+            prepared.append([
+                Paragraph(rich(cell, latin), ParagraphStyle(
+                    f"{key}-{column_index}", parent=base, leading=leading,
+                    alignment=block.align[column_index],
+                ))
+                for column_index, cell in enumerate(row)
+            ])
+        row_padding = options["long_table_row_padding_pt"] if long_table else options["body_row_padding_pt"]
+        return Table(prepared, colWidths=col_widths, style=TableStyle([
+            ("LEFTPADDING", (0, 0), (-1, -1), 6.0),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 6.0),
+            ("TOPPADDING", (0, 1), (-1, -1), row_padding),
+            ("BOTTOMPADDING", (0, 1), (-1, -1), row_padding),
+            ("TOPPADDING", (0, 0), (-1, 0), 4.2),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 4.2),
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+            ("LINEABOVE", (0, 0), (-1, 0), 0.85, self.ink),
+            ("LINEBELOW", (0, 0), (-1, 0), 0.45, self.rule),
+            ("LINEBELOW", (0, -1), (-1, -1), 0.85, self.ink),
+        ]))
+
+    def page_plan(self, blocks):
+        """Choose page breaks with space for complete figures, tables, and body paragraphs."""
+        count = len(blocks)
+        costs = [float("inf")] * count + [0]
+        breaks = [None] * count
+        for start in range(count - 1, -1, -1):
+            used = 0
+            for end in range(start, count):
+                block = blocks[end]
+                used += block.extent
+                if used > self.depth:
+                    break
+                if block.kind in ("title", "section"):
+                    continue
+                remaining = self.depth - used
+                slack_cost = remaining ** 2 / 1400 * (0.50 if end == count - 1 else 1)
+                cost = 110 + slack_cost + costs[end + 1]
+                if cost < costs[start]:
+                    costs[start] = cost
+                    breaks[start] = end + 1
+        if breaks[0] is None:
+            raise ValueError("Could not find valid page breaks with these dimensions")
+        pages = []
+        start = 0
+        while start < count:
+            end = breaks[start]
+            pages.append(blocks[start:end])
+            start = end
+        return pages
+
+    def render(self, output, title, pages):
+        canvas = Canvas(str(output), pagesize=A4, pageCompression=1, invariant=1)
+        canvas.setTitle(title)
+        rendered = []
+        inventory = []
+        for number, blocks in enumerate(pages, 1):
+            y = self.top
+            page_blocks = []
+            for block in blocks:
+                y -= block.space_before
+                if block.kind == "section":
+                    bookmark = f"section-{len(rendered)}"
+                    canvas.bookmarkHorizontalAbsolute(bookmark, y + 4)
+                    canvas.addOutlineEntry(block.original, bookmark)
+                if block.kind == "figure":
+                    caption, caption_height, image_width, image_height = block.flow
+                    canvas.drawImage(str(block.file), (self.width - image_width) / 2,
+                                     y - image_height, image_width, image_height, mask="auto")
+                    caption.drawOn(canvas, self.margin, y - image_height - 5 - caption_height)
+                    page_blocks.append({"figure": block.number, "width_pt": round(image_width, 2)})
+                else:
+                    block.flow.drawOn(canvas, self.margin, y - block.height)
+                    if block.kind == "table":
+                        page_blocks.append({"table": block.number, "body_rows": len(block.rows) - 1})
+                rendered.append(block)
+                y -= block.height + block.space_after
+            canvas.setFillColor(self.ink)
+            canvas.setFont("Times", 9.5)
+            canvas.drawCentredString(self.width / 2, 29, str(number))
+            inventory.append({"page": number, "content_depth_pt": round(self.top - y, 2), "items": page_blocks})
+            canvas.showPage()
+        canvas.save()
+        return rendered, inventory
+
+
+def digest(file):
+    checksum = hashlib.sha256()
+    with file.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            checksum.update(chunk)
+    return checksum.hexdigest()
+
+
+def fingerprint(block):
+    return block.kind, block.number, block.original, block.file, block.rows
+
+
+def compact(text):
+    return re.sub(r"\s", "", text)
+
+
+def audit(source, settings_file, blocks, rendered, inventory, pdf):
+    if list(map(fingerprint, blocks)) != list(map(fingerprint, rendered)):
+        raise ValueError("The rendered block order or content differs from the source")
+    page_text = []
+    reader = PdfReader(pdf)
+    for number, page in enumerate(reader.pages, 1):
+        furniture = str(number)
+        text = compact(page.extract_text())
+        if not text.endswith(furniture):
+            raise ValueError(f"Could not verify page furniture on page {number}")
+        page_text.append(text[:-len(furniture)])
+    source_text = "".join(compact("".join(cell for row in block.rows for cell in row))
+                          if block.kind == "table" else compact(block.original) for block in blocks)
+    actual = "".join(page_text)
+    if source_text != actual:
+        offset = next((i for i, pair in enumerate(zip(source_text, actual)) if pair[0] != pair[1]),
+                      min(len(source_text), len(actual)))
+        raise ValueError(f"PDF text differs at character {offset}: "
+                         f"expected {source_text[offset:offset + 50]!r}, extracted {actual[offset:offset + 50]!r}")
+    figures = [block for block in blocks if block.kind == "figure"]
+    tables = [block for block in blocks if block.kind == "table"]
+    image_count = sum(len(page.images) for page in reader.pages)
+    if image_count != len(figures):
+        raise ValueError(f"Expected {len(figures)} images, found {image_count} in the PDF")
+    return {
+        "source": source.name,
+        "source_sha256": digest(source),
+        "style_sha256": digest(settings_file),
+        "pages": len(reader.pages),
+        "visible_text_check": "Exact character match after removing line-ending whitespace and page furniture.",
+        "content_characters_without_whitespace": len(source_text),
+        "sections": sum(block.kind == "section" for block in blocks),
+        "tables": len(tables),
+        "table_body_rows": sum(len(block.rows) - 1 for block in tables),
+        "figures": len(figures),
+        "image_sha256": {str(block.file.relative_to(source.parent)): digest(block.file) for block in figures},
+        "page_layout": inventory,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--style", type=Path, default=Path(__file__).with_name("journal_style.json"))
+    args = parser.parse_args()
+    source, output = args.source.resolve(), args.output.resolve()
+    record = output.with_suffix(".layout.json")
+    if output.exists() or record.exists():
+        parser.error("Output already exists. Choose a fresh version or a different output path.")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    settings = json.loads(args.style.read_text(encoding="utf-8-sig"))
+    register_fonts(settings)
+    blocks = read_manuscript(source)
+    layout = Layout(settings)
+    layout.prepare(blocks)
+    pages = layout.page_plan(blocks)
+    staged = output.with_name(output.stem + ".working.pdf")
+    if staged.exists():
+        parser.error("A working PDF already exists. Choose another output path.")
+    try:
+        drawn, inventory = layout.render(staged, blocks[0].original, pages)
+        report = audit(source, args.style, blocks, drawn, inventory, staged)
+        with record.open("x", encoding="utf-8") as stream:
+            json.dump(report, stream, indent=2, ensure_ascii=False)
+            stream.write("\n")
+        staged.rename(output)
+    finally:
+        staged.unlink(missing_ok=True)
+    print(f"{report['pages']} pages, {report['figures']} figures, {report['tables']} tables, "
+          f"{report['content_characters_without_whitespace']} text characters verified")
+
+
+if __name__ == "__main__":
+    main()

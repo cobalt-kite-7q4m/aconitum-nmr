@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="899.03952pt" height="294.23952pt" viewBox="0 0 899.03952 294.23952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-27T22:13:02.613199</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 294.23952 
+L 899.03952 294.23952 
+L 899.03952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 66.832395 178.245176 
+L 140.332275 178.245176 
+" clip-path="url(#pa783198a25)" style="fill: none; stroke: #405869; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 158.707245 178.245176 
+L 232.207125 178.245176 
+" clip-path="url(#pa783198a25)" style="fill: none; stroke: #405869; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 57.64491 178.245176 
+L 19.057473 114.699543 
+" clip-path="url(#pa783198a25)" style="fill: none; stroke: #405869; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 57.64491 178.245176 
+L 105.419832 114.699543 
+" clip-path="url(#pa783198a25)" style="fill: none; stroke: #405869; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 57.64491 166.897741 
+L 57.64491 87.4657 
+" clip-path="url(#pa783198a25)" style="fill: none; stroke: #b04e36; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 57.64491 190.735898 
+C 60.957488 190.735898 64.134838 189.419797 66.477185 187.07745 
+C 68.819531 184.735104 70.135633 181.557754 70.135633 178.245176 
+C 70.135633 174.932597 68.819531 171.755248 66.477185 169.412901 
+C 64.134838 167.070554 60.957488 165.754453 57.64491 165.754453 
+C 54.332332 165.754453 51.154982 167.070554 48.812635 169.412901 
+C 46.470289 171.755248 45.154187 174.932597 45.154187 178.245176 
+C 45.154187 181.557754 46.470289 184.735104 48.812635 187.07745 
+C 51.154982 189.419797 54.332332 190.735898 57.64491 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="57.64491" y="182.434629" transform="rotate(-0 57.64491 182.434629)">K</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="57.64491" y="223.634913" transform="rotate(-0 57.64491 223.634913)">CH</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_3">
+     <path d="M 149.51976 190.735898 
+C 152.832338 190.735898 156.009688 189.419797 158.352035 187.07745 
+C 160.694381 184.735104 162.010483 181.557754 162.010483 178.245176 
+C 162.010483 174.932597 160.694381 171.755248 158.352035 169.412901 
+C 156.009688 167.070554 152.832338 165.754453 149.51976 165.754453 
+C 146.207182 165.754453 143.029832 167.070554 140.687485 169.412901 
+C 138.345139 171.755248 137.029037 174.932597 137.029037 178.245176 
+C 137.029037 181.557754 138.345139 184.735104 140.687485 187.07745 
+C 143.029832 189.419797 146.207182 190.735898 149.51976 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="149.51976" y="182.434629" transform="rotate(-0 149.51976 182.434629)">V</text>
+   </g>
+   <g id="text_4">
+    <!-- $\mathrm{CH}_{2}$ -->
+    <g transform="translate(140.05976 223.634913)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-size: 11px; font-family: 'STIXGeneral'">𝖢</tspan>
+      <tspan x="7.380951" y="-0.5625" style="font-size: 11px; font-family: 'STIXGeneral'">𝖧</tspan>
+      <tspan x="14.792146" y="1.0875" style="font-size: 7.7px; font-family: 'STIXGeneral'">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <g id="patch_4">
+     <path d="M 241.39461 190.735898 
+C 244.707188 190.735898 247.884538 189.419797 250.226885 187.07745 
+C 252.569231 184.735104 253.885333 181.557754 253.885333 178.245176 
+C 253.885333 174.932597 252.569231 171.755248 250.226885 169.412901 
+C 247.884538 167.070554 244.707188 165.754453 241.39461 165.754453 
+C 238.082032 165.754453 234.904682 167.070554 232.562335 169.412901 
+C 230.219989 171.755248 228.903887 174.932597 228.903887 178.245176 
+C 228.903887 181.557754 230.219989 184.735104 232.562335 187.07745 
+C 234.904682 189.419797 238.082032 190.735898 241.39461 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="241.39461" y="182.434629" transform="rotate(-0 241.39461 182.434629)">O</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="241.39461" y="223.634913" transform="rotate(-0 241.39461 223.634913)">CH</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_5">
+     <path d="M 19.057473 124.692121 
+C 21.707536 124.692121 24.249415 123.63924 26.123293 121.765363 
+C 27.99717 119.891485 29.050051 117.349606 29.050051 114.699543 
+C 29.050051 112.04948 27.99717 109.5076 26.123293 107.633723 
+C 24.249415 105.759846 21.707536 104.706965 19.057473 104.706965 
+C 16.40741 104.706965 13.865531 105.759846 11.991653 107.633723 
+C 10.117776 109.5076 9.064895 112.04948 9.064895 114.699543 
+C 9.064895 117.349606 10.117776 119.891485 11.991653 121.765363 
+C 13.865531 123.63924 16.40741 124.692121 19.057473 124.692121 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="19.057473" y="118.051105" transform="rotate(-0 19.057473 118.051105)">R</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_6">
+     <path d="M 105.419832 124.692121 
+C 108.069895 124.692121 110.611774 123.63924 112.485652 121.765363 
+C 114.359529 119.891485 115.41241 117.349606 115.41241 114.699543 
+C 115.41241 112.04948 114.359529 109.5076 112.485652 107.633723 
+C 110.611774 105.759846 108.069895 104.706965 105.419832 104.706965 
+C 102.769769 104.706965 100.22789 105.759846 98.354012 107.633723 
+C 96.480135 109.5076 95.427254 112.04948 95.427254 114.699543 
+C 95.427254 117.349606 96.480135 119.891485 98.354012 121.765363 
+C 100.22789 123.63924 102.769769 124.692121 105.419832 124.692121 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="105.419832" y="118.051105" transform="rotate(-0 105.419832 118.051105)">M</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_7">
+     <path d="M 57.64491 77.261554 
+C 60.957488 77.261554 64.134838 75.945453 66.477185 73.603106 
+C 68.819531 71.26076 70.135633 68.08341 70.135633 64.770831 
+C 70.135633 61.458253 68.819531 58.280903 66.477185 55.938557 
+C 64.134838 53.59621 60.957488 52.280109 57.64491 52.280109 
+C 54.332332 52.280109 51.154982 53.59621 48.812635 55.938557 
+C 46.470289 58.280903 45.154187 61.458253 45.154187 64.770831 
+C 45.154187 68.08341 46.470289 71.26076 48.812635 73.603106 
+C 51.154982 75.945453 54.332332 77.261554 57.64491 77.261554 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="57.64491" y="68.960285" transform="rotate(-0 57.64491 68.960285)">H</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'Arial'" transform="translate(80.37601 255.322068)">K 已接 R、V、M 并带一个氢，</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'Arial'" transform="translate(87.693198 271.294138)">再增加 H 桥键会超过四价。</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="149.51976" y="13.381094" transform="rotate(-0 149.51976 13.381094)">H 接 K：K 在已建片段中满价</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_6">
+    <path d="M 366.832395 178.245176 
+L 440.332275 178.245176 
+" clip-path="url(#p58011fbbe9)" style="fill: none; stroke: #405869; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 458.707245 178.245176 
+L 532.207125 178.245176 
+" clip-path="url(#p58011fbbe9)" style="fill: none; stroke: #405869; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 541.39461 166.897741 
+L 541.39461 87.4657 
+" clip-path="url(#p58011fbbe9)" style="fill: none; stroke: #245278; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <g id="patch_8">
+     <path d="M 357.64491 190.735898 
+C 360.957488 190.735898 364.134838 189.419797 366.477185 187.07745 
+C 368.819531 184.735104 370.135633 181.557754 370.135633 178.245176 
+C 370.135633 174.932597 368.819531 171.755248 366.477185 169.412901 
+C 364.134838 167.070554 360.957488 165.754453 357.64491 165.754453 
+C 354.332332 165.754453 351.154982 167.070554 348.812635 169.412901 
+C 346.470289 171.755248 345.154187 174.932597 345.154187 178.245176 
+C 345.154187 181.557754 346.470289 184.735104 348.812635 187.07745 
+C 351.154982 189.419797 354.332332 190.735898 357.64491 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="357.64491" y="182.434629" transform="rotate(-0 357.64491 182.434629)">K</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="357.64491" y="223.634913" transform="rotate(-0 357.64491 223.634913)">CH</text>
+   </g>
+   <g id="text_14">
+    <g id="patch_9">
+     <path d="M 449.51976 190.735898 
+C 452.832338 190.735898 456.009688 189.419797 458.352035 187.07745 
+C 460.694381 184.735104 462.010483 181.557754 462.010483 178.245176 
+C 462.010483 174.932597 460.694381 171.755248 458.352035 169.412901 
+C 456.009688 167.070554 452.832338 165.754453 449.51976 165.754453 
+C 446.207182 165.754453 443.029832 167.070554 440.687485 169.412901 
+C 438.345139 171.755248 437.029037 174.932597 437.029037 178.245176 
+C 437.029037 181.557754 438.345139 184.735104 440.687485 187.07745 
+C 443.029832 189.419797 446.207182 190.735898 449.51976 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="449.51976" y="182.434629" transform="rotate(-0 449.51976 182.434629)">V</text>
+   </g>
+   <g id="text_15">
+    <!-- $\mathrm{CH}_{2}$ -->
+    <g transform="translate(440.05976 223.634913)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-size: 11px; font-family: 'STIXGeneral'">𝖢</tspan>
+      <tspan x="7.380951" y="-0.5625" style="font-size: 11px; font-family: 'STIXGeneral'">𝖧</tspan>
+      <tspan x="14.792146" y="1.0875" style="font-size: 7.7px; font-family: 'STIXGeneral'">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_16">
+    <g id="patch_10">
+     <path d="M 541.39461 190.735898 
+C 544.707188 190.735898 547.884538 189.419797 550.226885 187.07745 
+C 552.569231 184.735104 553.885333 181.557754 553.885333 178.245176 
+C 553.885333 174.932597 552.569231 171.755248 550.226885 169.412901 
+C 547.884538 167.070554 544.707188 165.754453 541.39461 165.754453 
+C 538.082032 165.754453 534.904682 167.070554 532.562335 169.412901 
+C 530.219989 171.755248 528.903887 174.932597 528.903887 178.245176 
+C 528.903887 181.557754 530.219989 184.735104 532.562335 187.07745 
+C 534.904682 189.419797 538.082032 190.735898 541.39461 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="541.39461" y="182.434629" transform="rotate(-0 541.39461 182.434629)">O</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="541.39461" y="223.634913" transform="rotate(-0 541.39461 223.634913)">CH</text>
+   </g>
+   <g id="text_18">
+    <g id="patch_11">
+     <path d="M 541.39461 77.261554 
+C 544.707188 77.261554 547.884538 75.945453 550.226885 73.603106 
+C 552.569231 71.26076 553.885333 68.08341 553.885333 64.770831 
+C 553.885333 61.458253 552.569231 58.280903 550.226885 55.938557 
+C 547.884538 53.59621 544.707188 52.280109 541.39461 52.280109 
+C 538.082032 52.280109 534.904682 53.59621 532.562335 55.938557 
+C 530.219989 58.280903 528.903887 61.458253 528.903887 64.770831 
+C 528.903887 68.08341 530.219989 71.26076 532.562335 73.603106 
+C 534.904682 75.945453 538.082032 77.261554 541.39461 77.261554 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="541.39461" y="68.960285" transform="rotate(-0 541.39461 68.960285)">H</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="449.51976" y="271.294138" transform="rotate(-0 449.51976 271.294138)">H 对 V 的联系沿 H–O–V 传递。</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="449.51976" y="13.381094" transform="rotate(-0 449.51976 13.381094)">H 接 O：整体组装采用</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="line2d_9">
+    <path d="M 666.832395 178.245176 
+L 740.332275 178.245176 
+" clip-path="url(#p5a5c3c4595)" style="fill: none; stroke: #405869; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 758.707245 178.245176 
+L 832.207125 178.245176 
+" clip-path="url(#p5a5c3c4595)" style="fill: none; stroke: #405869; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 749.51976 166.897741 
+L 749.51976 87.4657 
+" clip-path="url(#p5a5c3c4595)" style="fill: none; stroke: #b04e36; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_21">
+    <g id="patch_12">
+     <path d="M 657.64491 190.735898 
+C 660.957488 190.735898 664.134838 189.419797 666.477185 187.07745 
+C 668.819531 184.735104 670.135633 181.557754 670.135633 178.245176 
+C 670.135633 174.932597 668.819531 171.755248 666.477185 169.412901 
+C 664.134838 167.070554 660.957488 165.754453 657.64491 165.754453 
+C 654.332332 165.754453 651.154982 167.070554 648.812635 169.412901 
+C 646.470289 171.755248 645.154187 174.932597 645.154187 178.245176 
+C 645.154187 181.557754 646.470289 184.735104 648.812635 187.07745 
+C 651.154982 189.419797 654.332332 190.735898 657.64491 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="657.64491" y="182.434629" transform="rotate(-0 657.64491 182.434629)">K</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="657.64491" y="223.634913" transform="rotate(-0 657.64491 223.634913)">CH</text>
+   </g>
+   <g id="text_23">
+    <g id="patch_13">
+     <path d="M 749.51976 190.735898 
+C 752.832338 190.735898 756.009688 189.419797 758.352035 187.07745 
+C 760.694381 184.735104 762.010483 181.557754 762.010483 178.245176 
+C 762.010483 174.932597 760.694381 171.755248 758.352035 169.412901 
+C 756.009688 167.070554 752.832338 165.754453 749.51976 165.754453 
+C 746.207182 165.754453 743.029832 167.070554 740.687485 169.412901 
+C 738.345139 171.755248 737.029037 174.932597 737.029037 178.245176 
+C 737.029037 181.557754 738.345139 184.735104 740.687485 187.07745 
+C 743.029832 189.419797 746.207182 190.735898 749.51976 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="749.51976" y="182.434629" transform="rotate(-0 749.51976 182.434629)">V</text>
+   </g>
+   <g id="text_24">
+    <!-- $\mathrm{CH}_{2}$ -->
+    <g transform="translate(740.05976 223.634913)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-size: 11px; font-family: 'STIXGeneral'">𝖢</tspan>
+      <tspan x="7.380951" y="-0.5625" style="font-size: 11px; font-family: 'STIXGeneral'">𝖧</tspan>
+      <tspan x="14.792146" y="1.0875" style="font-size: 7.7px; font-family: 'STIXGeneral'">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_25">
+    <g id="patch_14">
+     <path d="M 841.39461 190.735898 
+C 844.707188 190.735898 847.884538 189.419797 850.226885 187.07745 
+C 852.569231 184.735104 853.885333 181.557754 853.885333 178.245176 
+C 853.885333 174.932597 852.569231 171.755248 850.226885 169.412901 
+C 847.884538 167.070554 844.707188 165.754453 841.39461 165.754453 
+C 838.082032 165.754453 834.904682 167.070554 832.562335 169.412901 
+C 830.219989 171.755248 828.903887 174.932597 828.903887 178.245176 
+C 828.903887 181.557754 830.219989 184.735104 832.562335 187.07745 
+C 834.904682 189.419797 838.082032 190.735898 841.39461 190.735898 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="841.39461" y="182.434629" transform="rotate(-0 841.39461 182.434629)">O</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="841.39461" y="223.634913" transform="rotate(-0 841.39461 223.634913)">CH</text>
+   </g>
+   <g id="text_27">
+    <g id="patch_15">
+     <path d="M 749.51976 77.261554 
+C 752.832338 77.261554 756.009688 75.945453 758.352035 73.603106 
+C 760.694381 71.26076 762.010483 68.08341 762.010483 64.770831 
+C 762.010483 61.458253 760.694381 58.280903 758.352035 55.938557 
+C 756.009688 53.59621 752.832338 52.280109 749.51976 52.280109 
+C 746.207182 52.280109 743.029832 53.59621 740.687485 55.938557 
+C 738.345139 58.280903 737.029037 61.458253 737.029037 64.770831 
+C 737.029037 68.08341 738.345139 71.26076 740.687485 73.603106 
+C 743.029832 75.945453 746.207182 77.261554 749.51976 77.261554 
+z
+" style="fill: #ffffff; stroke: #9cabb5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="749.51976" y="68.960285" transform="rotate(-0 749.51976 68.960285)">H</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'Arial'" transform="translate(689.658823 255.336911)">V 已有两个碳键和两个氢，</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'Arial'" transform="translate(689.51976 271.294138)">再加一个碳键即超过四价。</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="749.51976" y="13.381094" transform="rotate(-0 749.51976 13.381094)">H 直接接 V：超过四价</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa783198a25">
+   <rect x="2.52" y="19.381094" width="293.99952" height="272.338426"/>
+  </clipPath>
+  <clipPath id="p58011fbbe9">
+   <rect x="302.52" y="19.381094" width="293.99952" height="272.338426"/>
+  </clipPath>
+  <clipPath id="p5a5c3c4595">
+   <rect x="602.52" y="19.381094" width="293.99952" height="272.338426"/>
+  </clipPath>
+ </defs>
+</svg>

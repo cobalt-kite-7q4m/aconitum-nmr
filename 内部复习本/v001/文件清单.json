@@ -1,0 +1,345 @@
+{
+  "version": "v001",
+  "files": [
+    {
+      "file": "先读我.txt",
+      "bytes": 1827,
+      "sha256": "b7123c93afca0513f35a83282e8f2e541603e0058fc67ff861d648eec434d8fa"
+    },
+    {
+      "file": "原题谱图/01_IR.png",
+      "bytes": 54452,
+      "sha256": "0e0064924d179fc5ded2d98e8213e84e57ebbc7bde2e5f971630842c74461a7a"
+    },
+    {
+      "file": "原题谱图/02_1H.png",
+      "bytes": 294321,
+      "sha256": "7a3d33cc9289c6436b73bc8bf70aa6b45cc4f4012638e64ffaf0bb16f31ea04b"
+    },
+    {
+      "file": "原题谱图/03_13C.png",
+      "bytes": 551469,
+      "sha256": "7d5540003a515323d8d5b7ede0bf02836f5b6082c5c4cf2629260ff0941b0733"
+    },
+    {
+      "file": "原题谱图/04_DEPT-135.png",
+      "bytes": 432254,
+      "sha256": "71b75a7a9e63fc95322eb70daa115b47375d78645c630fdb02fdb1924a9e128e"
+    },
+    {
+      "file": "原题谱图/05_HSQC.png",
+      "bytes": 687010,
+      "sha256": "29e5ad4d4d96cf810fecca8e0c41afc3f14effabb48272f61aa3488533abf8bc"
+    },
+    {
+      "file": "原题谱图/06_COSY.png",
+      "bytes": 1027703,
+      "sha256": "fd942cd28be0a9bd080d8bc24c7cc11842f8d2c54a19bf708b7530304341c31a"
+    },
+    {
+      "file": "原题谱图/07_NOESY.png",
+      "bytes": 1356503,
+      "sha256": "10536f725247c553c1c8ab5e14d2ddbe59a2dd7f796a869a4e672207fac83ecf"
+    },
+    {
+      "file": "原题谱图/08_HMBC.png",
+      "bytes": 809688,
+      "sha256": "702a6dff057ae1b8dbdcad937ca8f51c7f6c142e34f44f8e56a26300fa06f1fa"
+    },
+    {
+      "file": "原题谱图/图片来源.json",
+      "bytes": 2659,
+      "sha256": "80cfc07f8dde67b74ef377b947a2238f555f3e3ed72ad7a2247e3d637fa3622d"
+    },
+    {
+      "file": "原题谱图/打开原题谱图.html",
+      "bytes": 2674,
+      "sha256": "48396ab259c8aa68ef3514f5c12ad79745214f057ebc2ce86503d24506c26df6"
+    },
+    {
+      "file": "学习记录空表.tsv",
+      "bytes": 374,
+      "sha256": "599b70210bfb42726e3846a6010361669a80d7ea9005c92b22c86d578b2ddf6c"
+    },
+    {
+      "file": "完整编号归属表.tsv",
+      "bytes": 1768,
+      "sha256": "5426bb258b4e003ae640acc386456c263248a6e4b39af167157e6e099cd32740"
+    },
+    {
+      "file": "打开复习本.html",
+      "bytes": 109889,
+      "sha256": "4ee85d0b04669844419fb0bc7055b23936c50c88c5d1274dccbddf4aaab3593b"
+    },
+    {
+      "file": "矢量教学图/教学01_推理路线.svg",
+      "bytes": 151038,
+      "sha256": "dde2e5f03be6b0650dc9e9418eedeb36223aacebfb6b9d37306e23874c28bcd7"
+    },
+    {
+      "file": "矢量教学图/教学02_面积与裂分示意.svg",
+      "bytes": 1312582,
+      "sha256": "7eb7a3bd715c78e3f230db6a4f16ce455a51b198342b2310e9bce6455677212c"
+    },
+    {
+      "file": "矢量教学图/教学03_DEPT分类.svg",
+      "bytes": 36894,
+      "sha256": "471fbe49db6002c30459bdf490ffa8a3c669f132e1faac1a311fc76734ca345e"
+    },
+    {
+      "file": "矢量教学图/教学04_HSQC坐标追踪.svg",
+      "bytes": 64159,
+      "sha256": "931e68e0615f53e9ababda93b8b0d47dca2307d66076e54579a20cc3abe7aa11"
+    },
+    {
+      "file": "矢量教学图/教学05_真实积分区间.svg",
+      "bytes": 177929,
+      "sha256": "2702782da526dfe0bbe2b4f4cc9d868786547b31179704a6c48366d8c52cdb43"
+    },
+    {
+      "file": "矢量教学图/教学06_元素与羟基守恒.svg",
+      "bytes": 74985,
+      "sha256": "8e44ef0c8b92803a1d03d87dbb499b53be8a8b26a8bdb02bef28bc469de1fe37"
+    },
+    {
+      "file": "矢量教学图/教学07_COSY往返流程.svg",
+      "bytes": 84995,
+      "sha256": "f8bf9080d3f50bb8be4c0ec23eeb2de2382d88c7a8fbb917d7737458d2e7e60c"
+    },
+    {
+      "file": "矢量教学图/教学08_HMBC数键.svg",
+      "bytes": 30353,
+      "sha256": "49b9fb0c76f25fc117e3df936459483f7c1c042423f9b3bf14db82adccd64944"
+    },
+    {
+      "file": "矢量教学图/教学09_碳的剩余键位.svg",
+      "bytes": 40845,
+      "sha256": "89fe3313171df6ccabd8d7fc2d8318e9dd361e1adba7e0e41892e1694f6914e7"
+    },
+    {
+      "file": "矢量教学图/教学10_独立环与闭合路线.svg",
+      "bytes": 34883,
+      "sha256": "730c6a174a8bde4f5625bf5d78faad6cee8a06baf36e3295312447c017b7deed"
+    },
+    {
+      "file": "矢量教学图/教学11_两个模拟酯的比较.svg",
+      "bytes": 37203,
+      "sha256": "1983898b24daf0a3cee148845617b25e9a78e2bee53411fe85a0650fccff14a1"
+    },
+    {
+      "file": "碳氢对应清单.tsv",
+      "bytes": 2140,
+      "sha256": "ef9158e666b28d4f33be2e634455c983b2d9141f0af5369e22c70a7ac222f365"
+    },
+    {
+      "file": "解谱内部复习本_从碳氢谱到六环结构_v001.md",
+      "bytes": 99461,
+      "sha256": "676ce2ee0e24ca940539c22c22eca7a663aba6cca9fdf503434374c66bd8ebfd"
+    },
+    {
+      "file": "解谱内部复习本_从碳氢谱到六环结构_v001.pdf",
+      "bytes": 9020351,
+      "sha256": "4fc950020931187f71ca52a8e8cebfa2d8d84b84e17ee05a66cf9ac93a4969b9"
+    },
+    {
+      "file": "配图/原稿图02.png",
+      "bytes": 203158,
+      "sha256": "ce6b6f2c4968d0356008872f2957924d478b1573e79ca0ac05dc5d09120be80e"
+    },
+    {
+      "file": "配图/原稿图03.png",
+      "bytes": 158043,
+      "sha256": "9908da51f57a681851d41711848b9a34c613e0181e574966fe6cf42dfc84e3c0"
+    },
+    {
+      "file": "配图/原稿图04.png",
+      "bytes": 107733,
+      "sha256": "5714554e4b7e0b3ddc75e4622ffe8254c1e9cce1c3bec3cb668ebe4a3caae3d7"
+    },
+    {
+      "file": "配图/原稿图06.png",
+      "bytes": 145228,
+      "sha256": "f9d105ab74a2c4e867277b4dc6f7bde5ce8bb365d01e9a8e94170ed9aa5e32d1"
+    },
+    {
+      "file": "配图/原稿图07.png",
+      "bytes": 145048,
+      "sha256": "8e2ed6fba2d5de2c77a05c277054f1f9ecb6b1b3f057644c83ee0b9279f1eb55"
+    },
+    {
+      "file": "配图/原稿图08.png",
+      "bytes": 293756,
+      "sha256": "e3d131f25dd75f60187811fb35ef4f99740722ac83fc78ac5c98c8db49ba3d8d"
+    },
+    {
+      "file": "配图/原稿图09.png",
+      "bytes": 187626,
+      "sha256": "799bab622366c26892e5847d5a6225ea51548468f718f54f6d0bd5670b91510f"
+    },
+    {
+      "file": "配图/原稿图10.png",
+      "bytes": 320030,
+      "sha256": "2de7fff46b316d3ea47f86941287b06001cafb478e1cee10e86ee4cac937113f"
+    },
+    {
+      "file": "配图/原稿图12.png",
+      "bytes": 63585,
+      "sha256": "2da6e3c3b781738e7bab8ae2107b39bdc38ccbfd9f958b2dc6b910ee67ffefd4"
+    },
+    {
+      "file": "配图/原稿图13.png",
+      "bytes": 285971,
+      "sha256": "c6fc669f9dc5785b59eecb95836381b9431edb77ff338e10e0cf329ec4b71d84"
+    },
+    {
+      "file": "配图/原稿图14.png",
+      "bytes": 387636,
+      "sha256": "79b4a2c96af2b5186c96b0a696220f3e3ab4adf6b03fc182d67aaf3f71a1d2f7"
+    },
+    {
+      "file": "配图/原稿图15.png",
+      "bytes": 316170,
+      "sha256": "3e2deb1639fd32ff8ad69903ced29bd4ab394d270596d7425466046ee41f2d2c"
+    },
+    {
+      "file": "配图/原稿图16.png",
+      "bytes": 210732,
+      "sha256": "b4ae04b2861dc55d433567109e0fd303086aaa12ac48c3d85904788bc68f0308"
+    },
+    {
+      "file": "配图/原稿图17.png",
+      "bytes": 387485,
+      "sha256": "c66f8b2c240558b97de0732533333a2db574bf07b59b47d443f7356072e1bbbd"
+    },
+    {
+      "file": "配图/原稿图18.png",
+      "bytes": 109359,
+      "sha256": "fc7f0fa7cd53b5abdc00158087d38db2df13c0e2158dddbe5245bcc67f04e219"
+    },
+    {
+      "file": "配图/原稿图19.png",
+      "bytes": 610315,
+      "sha256": "ce381d241a7a910a6d977e91d9b36a3fcac7d18bb103a11e61f8469d369f8351"
+    },
+    {
+      "file": "配图/原稿图20.png",
+      "bytes": 169882,
+      "sha256": "3f889d11f06170813a36e6adf7d91ca5ce853486179668085b868a231782a68e"
+    },
+    {
+      "file": "配图/原稿图21.png",
+      "bytes": 312198,
+      "sha256": "c09debfc21a94172154a2cbc4bf9e3ba70617028e61c89a9cfa6eaff3b65b68a"
+    },
+    {
+      "file": "配图/原稿图22.png",
+      "bytes": 185479,
+      "sha256": "48c9c39c5ed20d843cff4d03b66cd9aff7cdac0cc8da1609513b8b8aed464a37"
+    },
+    {
+      "file": "配图/原稿图23.png",
+      "bytes": 157126,
+      "sha256": "511b90985d6a7c025ddc1e45650215ac83b1f6dd985414b5f3c9956066206613"
+    },
+    {
+      "file": "配图/原稿图24.png",
+      "bytes": 157792,
+      "sha256": "5d4d715cbefd0e51cc68965306b050015b64d35edae5c588bb5e731d9f727833"
+    },
+    {
+      "file": "配图/原稿图25.png",
+      "bytes": 183689,
+      "sha256": "03f5bb16a008f351568e021312d641495e00342359c310aea8f1ec004a70a64f"
+    },
+    {
+      "file": "配图/原稿图28.png",
+      "bytes": 197509,
+      "sha256": "08edc6842cbdfe9b800575641abe5d99afaca836fd51722a21987a5b83082b1f"
+    },
+    {
+      "file": "配图/原稿图37.png",
+      "bytes": 231148,
+      "sha256": "6f8069feb01bc4ea9a390954ce25edcc7dcab9f5c1148d8def8795424a8cf5f8"
+    },
+    {
+      "file": "配图/原稿图40.png",
+      "bytes": 234555,
+      "sha256": "553b690588fa8e990f20dba3694252e4a52c67fc40b27246dc82f580ec21d0bf"
+    },
+    {
+      "file": "配图/原稿图43.png",
+      "bytes": 172798,
+      "sha256": "64e0ba1cd6dfa1034665b15967a4a7eaa36545f171f583a1f1be482b2b5c3b4e"
+    },
+    {
+      "file": "配图/原稿图46.png",
+      "bytes": 250871,
+      "sha256": "bc4f87751522ae0ecce6e8bdf7db471bb48adc67b7ca67d8147612256189b6fa"
+    },
+    {
+      "file": "配图/原稿图47.png",
+      "bytes": 213500,
+      "sha256": "85a67c111aa2d93087b987a413d2438410b27673b5e41ca85a93123ea19b8485"
+    },
+    {
+      "file": "配图/原稿图49.png",
+      "bytes": 97265,
+      "sha256": "401fdb982a2f24ceabbd833c81684adf6e187e82e1577a6c2649df31234c0aae"
+    },
+    {
+      "file": "配图/教学01_推理路线.png",
+      "bytes": 225199,
+      "sha256": "2db0503760c1f6cdedf4122bb4c36bd45be842896f532f7bcd334235eef68644"
+    },
+    {
+      "file": "配图/教学02_面积与裂分示意.png",
+      "bytes": 104982,
+      "sha256": "7f2601a61c390e6d437e8e17fb0ae3ce38d0605567bdba182bd7bdd7e9f0aac9"
+    },
+    {
+      "file": "配图/教学03_DEPT分类.png",
+      "bytes": 52347,
+      "sha256": "672823eaaeea0430b16215504c58e75402735298e31c8d0bf5ccacf75de93fcb"
+    },
+    {
+      "file": "配图/教学04_HSQC坐标追踪.png",
+      "bytes": 195161,
+      "sha256": "7b747719c7be42b7351e184ec06f7d8ba8bd7b36efc024f035f15334fc0bb78d"
+    },
+    {
+      "file": "配图/教学05_真实积分区间.png",
+      "bytes": 256348,
+      "sha256": "8f43e4816009c6d7a4cd9c32478cf57269577358f6735efa499f3411b944a0cf"
+    },
+    {
+      "file": "配图/教学06_元素与羟基守恒.png",
+      "bytes": 126399,
+      "sha256": "8e28b25fcda0aa395ff0014a3e17dff12fb03a86d10330ca0cb7e7a940242bee"
+    },
+    {
+      "file": "配图/教学07_COSY往返流程.png",
+      "bytes": 121159,
+      "sha256": "c45dfb0ecc3a77a35d8cb88dbdeac95ce9cb7e7ec013fbc585983be82fa85ab5"
+    },
+    {
+      "file": "配图/教学08_HMBC数键.png",
+      "bytes": 89246,
+      "sha256": "cc6c8a075654cdc7877a8819e2dfd299e18dc69039b0df83e79a3546434243ec"
+    },
+    {
+      "file": "配图/教学09_碳的剩余键位.png",
+      "bytes": 100142,
+      "sha256": "51a595ea6a0159ce1bb3d3fe8a32dd4320205f4042d3e876f9779f628372f65b"
+    },
+    {
+      "file": "配图/教学10_独立环与闭合路线.png",
+      "bytes": 104593,
+      "sha256": "a3170dc35f622dda6df8c1ad4ef013c2c3c4eff10cc9e96cd3f3feb17807ef30"
+    },
+    {
+      "file": "配图/教学11_两个模拟酯的比较.png",
+      "bytes": 84944,
+      "sha256": "44648fcf7c92470880fd743f6ee6dc0e1854d961039dce99010a8e6037f0c7e2"
+    }
+  ]
+}

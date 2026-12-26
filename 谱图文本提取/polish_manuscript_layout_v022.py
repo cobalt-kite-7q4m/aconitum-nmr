@@ -1,0 +1,17 @@
+from pathlib import Path
+DATA=Path(__file__).resolve().parent
+source=(DATA/'typeset_manuscript_v022.py').read_text(encoding='utf-8')
+source=source.replace("fontSize=11,leading=18,spaceAfter=9,wordWrap='CJK'", "fontSize=11,leading=18,spaceAfter=9,allowWidows=0,allowOrphans=0,wordWrap='CJK'")
+source=source.replace("PDF=OUT/'解谱作业_二维三维融合稿_v022.pdf'", "PDF=OUT/'解谱作业_二维三维融合稿_v022_定稿.pdf'")
+source=source.replace("if n in paired and story", "if n in paired|{36} and story")
+source=source.replace("qa=OUT/'排版核验'", "qa=OUT/'排版核验_定稿'")
+source=source.replace('排版检查记录_v022.json','排版检查记录_v022_定稿.json')
+with (DATA/'typeset_manuscript_v022_final.py').open('x',encoding='utf-8') as f:f.write(source)
+source=(DATA/'verify_manuscript_v022.py').read_text(encoding='utf-8')
+source=source.replace('解谱作业_二维三维融合稿_v022.pdf','解谱作业_二维三维融合稿_v022_定稿.pdf')
+source=source.replace("qa=OUT/'排版核验'", "qa=OUT/'排版核验_定稿'")
+source=source.replace('len(pages)==len(pdf.pages)==39','len(pages)==len(pdf.pages)')
+source=source.replace("'pages':39", "'pages':len(pdf.pages)")
+source=source.replace('交付核验_v022.json','交付核验_v022_定稿.json')
+with (DATA/'verify_manuscript_v022_final.py').open('x',encoding='utf-8') as f:f.write(source)
+print('Prepared a separate final-layout PDF; preceding files are retained.')

@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="899.03952pt" height="452.63952pt" viewBox="0 0 899.03952 452.63952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-27T22:13:12.232745</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 452.63952 
+L 899.03952 452.63952 
+L 899.03952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 223.76988 159.999992 
+L 74.584247 159.999992 
+" clip-path="url(#pe21c65c159)" style="fill: none; stroke: #427895; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 223.76988 159.999992 
+L 223.76988 79.411235 
+" clip-path="url(#pe21c65c159)" style="fill: none; stroke: #427895; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 223.76988 159.999992 
+L 372.955513 159.999992 
+" clip-path="url(#pe21c65c159)" style="fill: none; stroke: #427895; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 223.76988 159.999992 
+L 223.76988 240.58875 
+" clip-path="url(#pe21c65c159)" style="fill: none; stroke: #427895; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 45.770497 179.177531 
+L 103.397997 179.177531 
+Q 107.597997 179.177531 107.597997 174.977531 
+L 107.597997 145.022453 
+Q 107.597997 140.822453 103.397997 140.822453 
+L 45.770497 140.822453 
+Q 41.570497 140.822453 41.570497 145.022453 
+L 41.570497 174.977531 
+Q 41.570497 179.177531 45.770497 179.177531 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(70.73534 156.421379)">E</text>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(45.770497 171.398918)">CH(OAc)</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 213.673474 98.588774 
+L 233.866286 98.588774 
+Q 238.066286 98.588774 238.066286 94.388774 
+L 238.066286 64.433696 
+Q 238.066286 60.233696 233.866286 60.233696 
+L 213.673474 60.233696 
+Q 209.473474 60.233696 209.473474 64.433696 
+L 209.473474 94.388774 
+Q 209.473474 98.588774 213.673474 98.588774 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(219.325974 75.832621)">K</text>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(213.673474 90.810161)">CH</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 362.859107 179.177531 
+L 383.05192 179.177531 
+Q 387.25192 179.177531 387.25192 174.977531 
+L 387.25192 145.022453 
+Q 387.25192 140.822453 383.05192 140.822453 
+L 362.859107 140.822453 
+Q 358.659107 140.822453 358.659107 145.022453 
+L 358.659107 174.977531 
+Q 358.659107 179.177531 362.859107 179.177531 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(367.264732 156.421379)">N</text>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(362.859107 171.398918)">CH</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_5">
+     <path d="M 203.305817 259.766289 
+L 244.233942 259.766289 
+Q 248.433942 259.766289 248.433942 255.566289 
+L 248.433942 225.611211 
+Q 248.433942 221.411211 244.233942 221.411211 
+L 203.305817 221.411211 
+Q 199.105817 221.411211 199.105817 225.611211 
+L 199.105817 255.566289 
+Q 199.105817 259.766289 203.305817 259.766289 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(218.355817 237.010137)">H</text>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(203.305817 251.987676)">CH(N)</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_6">
+     <path d="M 174.228864 180.75258 
+L 273.310896 180.75258 
+Q 277.810896 180.75258 277.810896 176.25258 
+L 277.810896 143.747405 
+Q 277.810896 139.247405 273.310896 139.247405 
+L 174.228864 139.247405 
+Q 169.728864 139.247405 169.728864 143.747405 
+L 169.728864 176.25258 
+Q 169.728864 180.75258 174.228864 180.75258 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(216.442146 155.960539)">M</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(174.228864 172.418352)">50.25 / 无氢碳</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle; fill: #245278" x="223.76988" y="299.687172" transform="rotate(-0 223.76988 299.687172)">闭合 E–T–Q–R–K–M–E；连接含氮 CH。</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #333333" x="13.898565" y="342.667843" transform="rotate(-0 13.898565 342.667843)">E 的氢 → M：氢–[E]–[M]。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #333333" x="13.898565" y="379.201413" transform="rotate(-0 13.898565 379.201413)">E 的氢 → N / H：经 M 传递三键联系。</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #333333" x="13.898565" y="415.734983" transform="rotate(-0 13.898565 415.734983)">N 的氢 → E：氢–[N]–[M]–[E]。</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="223.76988" y="14.312813" transform="rotate(-0 223.76988 14.312813)">桥头 M 的四个邻接位置及相关路径</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_5">
+    <path d="M 675.26964 159.999992 
+L 526.084007 159.999992 
+" clip-path="url(#pf3dc18cddc)" style="fill: none; stroke: #427895; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 675.26964 159.999992 
+L 675.26964 79.411235 
+" clip-path="url(#pf3dc18cddc)" style="fill: none; stroke: #427895; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 675.26964 159.999992 
+L 824.455273 159.999992 
+" clip-path="url(#pf3dc18cddc)" style="fill: none; stroke: #427895; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 675.26964 159.999992 
+L 675.26964 240.58875 
+" clip-path="url(#pf3dc18cddc)" style="fill: none; stroke: #427895; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <g id="patch_7">
+     <path d="M 514.044007 179.177531 
+L 538.124007 179.177531 
+Q 542.324007 179.177531 542.324007 174.977531 
+L 542.324007 145.022453 
+Q 542.324007 140.822453 538.124007 140.822453 
+L 514.044007 140.822453 
+Q 509.844007 140.822453 509.844007 145.022453 
+L 509.844007 174.977531 
+Q 509.844007 179.177531 514.044007 179.177531 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(522.043694 156.421379)">S</text>
+    <!-- $\mathrm{CH}_{2}$ -->
+    <g style="fill: #245278" transform="translate(514.044007 171.398918)">
+     <text>
+      <tspan x="0" y="-0.53125" style="font-size: 14px; font-family: 'STIXGeneral'; fill: #245278">𝖢</tspan>
+      <tspan x="9.393967" y="-0.53125" style="font-size: 14px; font-family: 'STIXGeneral'; fill: #245278">𝖧</tspan>
+      <tspan x="18.826427" y="1.56875" style="font-size: 9.8px; font-family: 'STIXGeneral'; fill: #245278">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_12">
+    <g id="patch_8">
+     <path d="M 665.173234 98.588774 
+L 685.366046 98.588774 
+Q 689.566046 98.588774 689.566046 94.388774 
+L 689.566046 64.433696 
+Q 689.566046 60.233696 685.366046 60.233696 
+L 665.173234 60.233696 
+Q 660.973234 60.233696 660.973234 64.433696 
+L 660.973234 94.388774 
+Q 660.973234 98.588774 665.173234 98.588774 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(669.56464 75.832621)">O</text>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(665.173234 90.810161)">CH</text>
+   </g>
+   <g id="text_13">
+    <g id="patch_9">
+     <path d="M 814.358867 179.177531 
+L 834.55168 179.177531 
+Q 838.75168 179.177531 838.75168 174.977531 
+L 838.75168 145.022453 
+Q 838.75168 140.822453 834.55168 140.822453 
+L 814.358867 140.822453 
+Q 810.158867 140.822453 810.158867 145.022453 
+L 810.158867 174.977531 
+Q 810.158867 179.177531 814.358867 179.177531 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(818.764492 156.421379)">N</text>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(814.358867 171.398918)">CH</text>
+   </g>
+   <g id="text_14">
+    <g id="patch_10">
+     <path d="M 649.377296 259.766289 
+L 701.161984 259.766289 
+Q 705.361984 259.766289 705.361984 255.566289 
+L 705.361984 225.611211 
+Q 705.361984 221.411211 701.161984 221.411211 
+L 649.377296 221.411211 
+Q 645.177296 221.411211 645.177296 225.611211 
+L 645.177296 255.566289 
+Q 645.177296 259.766289 649.377296 259.766289 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(669.937609 237.010137)">D</text>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(649.377296 251.987676)">CH(OH)</text>
+   </g>
+   <g id="text_15">
+    <g id="patch_11">
+     <path d="M 625.728624 180.75258 
+L 724.810656 180.75258 
+Q 729.310656 180.75258 729.310656 176.25258 
+L 729.310656 143.747405 
+Q 729.310656 139.247405 724.810656 139.247405 
+L 625.728624 139.247405 
+Q 621.228624 139.247405 621.228624 143.747405 
+L 621.228624 176.25258 
+Q 621.228624 180.75258 625.728624 180.75258 
+z
+" style="fill: #ffffff; stroke: #aab7c0; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(672.300109 155.960539)">J</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Arial'; fill: #245278" transform="translate(625.728624 172.418352)">51.53 / 无氢碳</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle; fill: #245278" x="675.26964" y="299.687172" transform="rotate(-0 675.26964 299.687172)">闭合含氧氢链；连接 D 及含氮桥的 O 端。</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #333333" x="465.398325" y="342.667843" transform="rotate(-0 465.398325 342.667843)">S 的氢 → J：氢–[S]–[J]。</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #333333" x="465.398325" y="379.201413" transform="rotate(-0 465.398325 379.201413)">S 的氢 → N / D：经 J 传递三键联系。</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #333333" x="465.398325" y="415.734983" transform="rotate(-0 465.398325 415.734983)">N 的氢 → S：氢–[N]–[J]–[S]。</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle" x="675.26964" y="14.312813" transform="rotate(-0 675.26964 14.312813)">桥头 J 的四个邻接位置及相关路径</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe21c65c159">
+   <rect x="2.52" y="20.312813" width="442.49976" height="429.806707"/>
+  </clipPath>
+  <clipPath id="pf3dc18cddc">
+   <rect x="454.01976" y="20.312813" width="442.49976" height="429.806707"/>
+  </clipPath>
+ </defs>
+</svg>

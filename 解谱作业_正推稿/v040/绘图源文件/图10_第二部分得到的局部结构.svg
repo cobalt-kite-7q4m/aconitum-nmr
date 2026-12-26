@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="541.44pt" height="180pt" viewBox="0 0 541.44 180" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-27T22:19:22.340319</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 180 
+L 541.44 180 
+L 541.44 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 72.52 77.355644 
+L 79.52 89.48 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 79.52 89.48 
+L 73.02 100.73833 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 79.52 90.98 
+L 91.52 90.98 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 79.52 87.98 
+L 91.52 87.98 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 7.52 27.48 
+L 169.52 27.48 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #aab6bf; stroke-width: 0.52; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 226.52 76.355644 
+L 233.52 88.48 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 233.52 88.48 
+L 227.02 99.73833 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 233.52 88.48 
+L 250.52 88.48 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 261.02 82.417822 
+L 269.52 67.69539 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 270.819038 66.94539 
+L 262.319038 52.222958 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 268.220962 68.44539 
+L 259.720962 53.722958 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 269.52 67.69539 
+L 293.52 67.69539 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 185.52 27.48 
+L 347.52 27.48 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #aab6bf; stroke-width: 0.52; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 419.52 84.48 
+L 436.52 84.48 
+" clip-path="url(#p768a202940)" style="fill: none; stroke-dasharray: 2.34,1.872; stroke-dashoffset: 0; stroke: #202326; stroke-width: 0.78"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 436.52 84.48 
+L 448.52 105.26461 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #202326; stroke-width: 0.78; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 363.52 27.48 
+L 525.52 27.48 
+" clip-path="url(#p768a202940)" style="fill: none; stroke: #aab6bf; stroke-width: 0.52; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <!-- R$^{1}$ -->
+    <g style="fill: #202326" transform="translate(61.36 72.43292)">
+     <text>
+      <tspan x="0" y="-0.239812" style="font-size: 11px; font-family: 'Arial'; fill: #202326">R</tspan>
+      <tspan x="8.117098" y="-4.782812" style="font-size: 7.7px; font-family: 'STIXGeneral'; fill: #202326">𝟣</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- R$^{2}$ -->
+    <g style="fill: #202326" transform="translate(61.36 114.002139)">
+     <text>
+      <tspan x="0" y="-0.25075" style="font-size: 11px; font-family: 'Arial'; fill: #202326">R</tspan>
+      <tspan x="8.117098" y="-4.79375" style="font-size: 7.7px; font-family: 'STIXGeneral'; fill: #202326">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- $\mathrm{CH}_2$ -->
+    <g style="fill: #202326" transform="translate(94.06 92.32668)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-size: 11px; font-family: 'STIXGeneral'; fill: #202326">𝖢</tspan>
+      <tspan x="7.380951" y="-0.5625" style="font-size: 11px; font-family: 'STIXGeneral'; fill: #202326">𝖧</tspan>
+      <tspan x="14.792146" y="1.0875" style="font-size: 7.7px; font-family: 'STIXGeneral'; fill: #202326">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #264d6f" x="86.52" y="79.938496" transform="rotate(-0 86.52 79.938496)">B</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #264d6f" x="108.52" y="77.938496" transform="rotate(-0 108.52 77.938496)">C</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #202326" x="7.52" y="17.48" transform="rotate(-0 7.52 17.48)">(a)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #202326" x="30.52" y="17.48" transform="rotate(-0 30.52 17.48)">末端亚甲基</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle; fill: #264d6f" x="90.52" y="143.48" transform="rotate(-0 90.52 143.48)">B、C</text>
+   </g>
+   <g id="text_9">
+    <!-- $\delta_{\mathrm{C}}$ / ppm   153.99, 111.95 -->
+    <g style="fill: #202326" transform="translate(35.274 160.48)">
+     <text>
+      <tspan x="0" y="-0.90625" style="font-style: italic; font-size: 9.2px; font-family: 'STIXNonUnicode'; fill: #202326"></tspan>
+      <tspan x="4.711062" y="0.47375" style="font-size: 6.44px; font-family: 'STIXGeneral'; fill: #202326">𝖢</tspan>
+      <tspan x="9.233408" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="11.951975" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">/</tspan>
+      <tspan x="15.877298" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="18.595865" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">p</tspan>
+      <tspan x="24.463663" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">p</tspan>
+      <tspan x="30.331461" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">m</tspan>
+      <tspan x="38.940256" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="41.658823" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="44.37739" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="47.095957" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">1</tspan>
+      <tspan x="52.483744" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">5</tspan>
+      <tspan x="57.87153" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">3</tspan>
+      <tspan x="63.259317" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">.</tspan>
+      <tspan x="65.470957" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">9</tspan>
+      <tspan x="70.858744" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">9</tspan>
+      <tspan x="76.24653" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">,</tspan>
+      <tspan x="78.45817" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="81.176737" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">1</tspan>
+      <tspan x="86.564524" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">1</tspan>
+      <tspan x="91.95231" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">1</tspan>
+      <tspan x="97.340097" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">.</tspan>
+      <tspan x="99.551737" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">9</tspan>
+      <tspan x="104.939524" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">5</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- R$^{1}$ -->
+    <g style="fill: #202326" transform="translate(215.36 71.43292)">
+     <text>
+      <tspan x="0" y="-0.239812" style="font-size: 11px; font-family: 'Arial'; fill: #202326">R</tspan>
+      <tspan x="8.117098" y="-4.782812" style="font-size: 7.7px; font-family: 'STIXGeneral'; fill: #202326">𝟣</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- R$^{2}$ -->
+    <g style="fill: #202326" transform="translate(215.36 113.002139)">
+     <text>
+      <tspan x="0" y="-0.25075" style="font-size: 11px; font-family: 'Arial'; fill: #202326">R</tspan>
+      <tspan x="8.117098" y="-4.79375" style="font-size: 7.7px; font-family: 'STIXGeneral'; fill: #202326">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Arial'; text-anchor: middle; fill: #202326" x="257.52" y="91.329795" transform="rotate(-0 257.52 91.329795)">O</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Arial'; text-anchor: middle; fill: #202326" x="257.52" y="49.760576" transform="rotate(-0 257.52 49.760576)">O</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #264d6f" x="233.52" y="103.938496" transform="rotate(-0 233.52 103.938496)">E</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #264d6f" x="281.52" y="80.153886" transform="rotate(-0 281.52 80.153886)">A</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #264d6f" x="298.52" y="60.153886" transform="rotate(-0 298.52 60.153886)">W</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #202326" x="185.52" y="17.48" transform="rotate(-0 185.52 17.48)">(b)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #202326" x="208.52" y="17.48" transform="rotate(-0 208.52 17.48)">乙酸酯</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle; fill: #264d6f" x="268.52" y="143.48" transform="rotate(-0 268.52 143.48)">E、A、W</text>
+   </g>
+   <g id="text_20">
+    <!-- $\delta_{\mathrm{C}}$ / ppm   75.26, 171.61, 22.06 -->
+    <g style="fill: #202326" transform="translate(201.59 160.48)">
+     <text>
+      <tspan x="0" y="-0.90625" style="font-style: italic; font-size: 9.2px; font-family: 'STIXNonUnicode'; fill: #202326"></tspan>
+      <tspan x="4.711062" y="0.47375" style="font-size: 6.44px; font-family: 'STIXGeneral'; fill: #202326">𝖢</tspan>
+      <tspan x="9.233408" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="11.951975" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">/</tspan>
+      <tspan x="15.877298" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="18.595865" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">p</tspan>
+      <tspan x="24.463663" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">p</tspan>
+      <tspan x="30.331461" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">m</tspan>
+      <tspan x="38.940256" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="41.658823" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="44.37739" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="47.095957" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">7</tspan>
+      <tspan x="52.483744" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">5</tspan>
+      <tspan x="57.87153" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">.</tspan>
+      <tspan x="60.08317" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">2</tspan>
+      <tspan x="65.470957" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">6</tspan>
+      <tspan x="70.858744" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">,</tspan>
+      <tspan x="73.070383" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="75.78895" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">1</tspan>
+      <tspan x="81.176737" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">7</tspan>
+      <tspan x="86.564524" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">1</tspan>
+      <tspan x="91.95231" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">.</tspan>
+      <tspan x="94.16395" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">6</tspan>
+      <tspan x="99.551737" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">1</tspan>
+      <tspan x="104.939524" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">,</tspan>
+      <tspan x="107.151163" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="109.86973" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">2</tspan>
+      <tspan x="115.257517" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">2</tspan>
+      <tspan x="120.645304" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">.</tspan>
+      <tspan x="122.856943" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">0</tspan>
+      <tspan x="128.24473" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">6</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'Arial'; text-anchor: middle; fill: #202326" x="412.52" y="87.32668" transform="rotate(-0 412.52 87.32668)">N</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #264d6f" x="436.52" y="74.938496" transform="rotate(-0 436.52 74.938496)">L</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #264d6f" x="458.52" y="108.723106" transform="rotate(-0 458.52 108.723106)">X</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #202326" x="363.52" y="17.48" transform="rotate(-0 363.52 17.48)">(c)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: start; fill: #202326" x="386.52" y="17.48" transform="rotate(-0 386.52 17.48)">乙基与候选 N–L 键</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'Arial'; text-anchor: middle; fill: #264d6f" x="446.52" y="143.48" transform="rotate(-0 446.52 143.48)">L、X</text>
+   </g>
+   <g id="text_27">
+    <!-- $\delta_{\mathrm{C}}$ / ppm   50.90, 13.66 -->
+    <g style="fill: #202326" transform="translate(396.656 160.48)">
+     <text>
+      <tspan x="0" y="-0.90625" style="font-style: italic; font-size: 9.2px; font-family: 'STIXNonUnicode'; fill: #202326"></tspan>
+      <tspan x="4.711062" y="0.47375" style="font-size: 6.44px; font-family: 'STIXGeneral'; fill: #202326">𝖢</tspan>
+      <tspan x="9.233408" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="11.951975" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">/</tspan>
+      <tspan x="15.877298" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="18.595865" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">p</tspan>
+      <tspan x="24.463663" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">p</tspan>
+      <tspan x="30.331461" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">m</tspan>
+      <tspan x="38.940256" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="41.658823" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="44.37739" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="47.095957" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">5</tspan>
+      <tspan x="52.483744" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">0</tspan>
+      <tspan x="57.87153" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">.</tspan>
+      <tspan x="60.08317" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">9</tspan>
+      <tspan x="65.470957" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">0</tspan>
+      <tspan x="70.858744" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">,</tspan>
+      <tspan x="73.070383" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326"> </tspan>
+      <tspan x="75.78895" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">1</tspan>
+      <tspan x="81.176737" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">3</tspan>
+      <tspan x="86.564524" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">.</tspan>
+      <tspan x="88.776163" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">6</tspan>
+      <tspan x="94.16395" y="-0.90625" style="font-size: 9.2px; font-family: 'Microsoft YaHei'; fill: #202326">6</tspan>
+     </text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p768a202940">
+   <rect x="2.52" y="2.52" width="536.4" height="174.96"/>
+  </clipPath>
+ </defs>
+</svg>

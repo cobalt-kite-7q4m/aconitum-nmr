@@ -1,0 +1,165 @@
+{
+  "method": "MestReNova Peaks(spectrum, full-scale region); existing recorded peaks are used when present, otherwise automatically detected",
+  "threshold": 0,
+  "region": {
+    "fromX": -4.091960307750921,
+    "toX": 16.392872214159024,
+    "fromY": -289042.2168460305,
+    "toY": 7931408.047065732
+  },
+  "count": 8,
+  "peaks": [
+    {
+      "id": "{0370c0d7-56eb-4cb9-af98-ec1f43f7524b}",
+      "shift_ppm": [
+        2.1718974258977237
+      ],
+      "width_ppm": [
+        0.0032596205671361024
+      ],
+      "intensity": 97298.42000605389,
+      "annotation": "Acetone",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{3a541de8-04a2-4fd2-b873-d02c273854d5}",
+      "shift_ppm": [
+        2.0990767807264246
+      ],
+      "width_ppm": [
+        0.0035693529872523767
+      ],
+      "intensity": 519442.17883516743,
+      "annotation": "AcOH",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{5c8e471b-a52e-415c-adad-6e3de4b63d65}",
+      "shift_ppm": [
+        1.7579769747025622
+      ],
+      "width_ppm": [
+        0.06097859994918742
+      ],
+      "intensity": 297333.99653722974,
+      "annotation": "Water",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{b1ea78e4-2720-40fa-8c80-7e5b1b5527ce}",
+      "shift_ppm": [
+        1.277465961875843
+      ],
+      "width_ppm": [
+        0.004246542708350393
+      ],
+      "intensity": 281574.1516800637,
+      "annotation": "Impurity",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{065e9d1a-0aa5-404a-99aa-9bf3e41cb119}",
+      "shift_ppm": [
+        1.248494743831098
+      ],
+      "width_ppm": [
+        0.008790879462500572
+      ],
+      "intensity": 980702.9880458447,
+      "annotation": "Oil",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{75b8b71f-2824-48d4-894a-287b1fec277d}",
+      "shift_ppm": [
+        0.8726322361436635
+      ],
+      "width_ppm": [
+        0.006362158573392911
+      ],
+      "intensity": 126953.52795290526,
+      "annotation": "Impurity",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{d03dd73c-0b72-4ff0-bf10-ecb03af47673}",
+      "shift_ppm": [
+        0.06184182016687958
+      ],
+      "width_ppm": [
+        0.0034609991562865408
+      ],
+      "intensity": 8824746.742644727,
+      "annotation": "Impurity",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    },
+    {
+      "id": "{e2fcc022-441d-4a4a-99a3-50a57b94b894}",
+      "shift_ppm": [
+        -0.00780952219701326
+      ],
+      "width_ppm": [
+        0.0027695367367984833
+      ],
+      "intensity": 1028134.7276661895,
+      "annotation": "TMS",
+      "compound_label": "",
+      "type": 2,
+      "kind": 1,
+      "flags": 2147483648,
+      "mode": 2,
+      "mode_options": {
+        "method": "Peak by Peak"
+      }
+    }
+  ]
+}
